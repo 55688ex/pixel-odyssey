@@ -1,1 +1,19 @@
-{"versionCode": 141, "versionName": "2.4.1", "notes": "聖誕樹背景模式：全螢幕聖誕樹＋大時間，獎勵照常掛機", "changelog": ["新增聖誕樹背景模式：頂部右側「🎄 聖誕樹模式」按鈕進入，全螢幕只看聖誕樹和中間下面的大時間，30種樹（6種x5色）每30秒洗牌輪播不重複，五隻偶像史萊姆在樹前跳舞、麋鹿繞樹、聖誕老人史萊姆發禮物；底下戰鬥與獎勵照常掛機結算、加成自動選最佳，點畫面、右上角回到遊戲按鈕或返回鍵退出", "聯絡作者：pixelody.tw@gmail.com"], "changelogEn": ["New Christmas Tree Mode: tap the 🎄 Tree Mode button at the top right for a full-screen tree and big clock — all 30 variants (6 trees x 5 colours) shuffled every 30 seconds with no repeats, five idol slimes dancing in front, a reindeer circling the tree and a Santa slime handing out gifts. Battles and rewards keep idling underneath and bonus cards auto-pick the best; tap anywhere, use Back to Game, or press back to exit", "Contact: pixelody.tw@gmail.com"], "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.1/PIXEL_ODYSSEY_v144.apk", "apkSize": 2553608}
+{
+  "versionCode": 142,
+  "versionName": "2.4.2",
+  "notes": "耶誕樹擴到60種＋頂部選單濃縮＋麋鹿最前層",
+  "changelog": [
+    "耶誕樹由30種擴到60種：保留經典6種x5色，新增30種特別風格（水晶冰宮、糖果屋薑餅、星空銀河、櫻花春雪、海洋珊瑚、火山熔岩、沙漠仙人掌、竹林禪風、楓葉秋金、極光幻彩、彩虹瀑布、機械齒輪、蒸汽龐克飛艇、哥德城堡、童話蘑菇、熱氣球嘉年華、千紙鶴、燈籠廟會、原住民圖騰、太空火箭、深海水母、雪人家族、馬卡龍甜點塔、電競霓虹、復古電視、魔法圖書館、音樂五線譜、英式茶壺花園、摩天輪樂園、鳳凰浴火重生）；圖鑑60卡、舊收集保留、隨機出現收集、聖誕樹模式60種每30秒不重複輪播",
+    "頂部遠征/角色/裝備濃縮成左邊一個「選單」下拉，聖誕樹模式按鈕移到選單右邊，狀態文字完整顯示不截斷",
+    "聖誕樹模式麋鹿移到最前面並縮小一半，繞樹完整可見不被擋住",
+    "聯絡作者：pixelody.tw@gmail.com"
+  ],
+  "changelogEn": [
+    "Christmas trees expanded from 30 to 60: the classic 6 trees x 5 colours remain, plus 30 new special styles (Crystal Ice Palace, Candy Gingerbread House, Milky Way Galaxy, Sakura Spring Snow, Ocean Coral, Volcano Lava, Desert Cactus, Bamboo Zen, Autumn Maple Gold, Aurora Borealis, Rainbow Waterfall, Clockwork Gear, Steampunk Airship, Gothic Castle Moonlight, Fairytale Mushroom Forest, Hot Air Balloon Carnival, Thousand Paper Cranes, Lantern Festival Temple, Indigenous Totem, Space Rocket, Deep-Sea Jellyfish, Snowman Family, Macaron Dessert Tower, Esports Neon, Retro TV, Magic Library, Musical Staff, English Teapot Garden, Ferris Wheel, Phoenix Rebirth). 60-card atlas, old collection kept, random appearances collect, Tree Mode shuffles all 60 every 30 seconds with no repeats",
+    "Expedition/Party/Gear condensed into one Menu dropdown at the top left, Tree Mode button moved beside it, and the status text now shows in full without truncation",
+    "Tree Mode reindeer moved to the front layer at half size, fully visible while circling the tree",
+    "Contact: pixelody.tw@gmail.com"
+  ],
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.2/PIXEL_ODYSSEY_v145.apk",
+  "apkSize": 2557704
+}
