@@ -1,15 +1,15 @@
 {
-  "versionCode": 144,
-  "versionName": "2.4.4",
-  "notes": "聖誕樹模式入口整理：系統選單移除、圖鑑展示圖點入、模式內回首頁",
+  "versionCode": 145,
+  "versionName": "2.4.5",
+  "notes": "節奏放慢：0.5倍速戰鬥場景至少停留25秒，聖誕樹模式每棵25秒",
   "changelog": [
-    "聖誕樹模式入口整理：系統選單移除入口（頂部按鈕保留），耶誕樹圖鑑點詳情展示圖直接以該棵樹進入聖誕樹模式，模式內新增「回首頁」按鈕",
+    "節奏放慢：0.5倍速下戰鬥場景（縣市/耶誕樹背景）至少停留25秒再切換，自動小遊戲間隔同步放慢（x1/x3等比例）；聖誕樹模式每棵停留25秒，60種不重複輪播",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Christmas Tree Mode entry cleanup: removed from the system menu (top button kept), tap a tree's preview in the atlas to enter Tree Mode showing that tree, and a Home button was added inside Tree Mode",
+    "Slower pacing: at 0.5x speed battle scenes (county/tree backdrops) now stay at least 25 seconds before switching and auto mini-game intervals slow down to match (x1/x3 scale proportionally); Tree Mode shows each tree for 25 seconds, all 60 shuffled with no repeats",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.4/PIXEL_ODYSSEY_v147.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.5/PIXEL_ODYSSEY_v148.apk",
   "apkSize": 2512528
 }
