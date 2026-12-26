@@ -1,1 +1,1 @@
-{"versionCode":102,"versionName":"2.0.2","notes":"檢查更新新增更新內容欄位","changelog":["檢查更新視窗新增「本版更新內容」欄位","使用者說明書改為新手版，只介紹遊戲、操作與角色","首頁左下角不顯示加成狀態列","加成卡自動選擇只選最好的","30種誇張表情包，開大獎/打BOSS彈出","YouTube連結整串貼上自動裁切，歌單最多10首"],"apkUrl":"https://github.com/55688ex/pixel-odyssey/releases/download/v2.0.2/PIXEL_ODYSSEY_v105.apk"}
+{"versionCode": 104, "versionName": "2.0.4", "notes": "使用者說明書加回首頁按鈕", "changelog": ["使用者說明書左上角與底部加「← 回首頁」按鈕，看完說明書回得去首頁"], "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.0.4/PIXEL_ODYSSEY_v107.apk"}
