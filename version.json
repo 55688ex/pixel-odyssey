@@ -1,15 +1,15 @@
 {
-  "versionCode": 143,
-  "versionName": "2.4.3",
-  "notes": "聖誕樹模式：背景建築固定不飄動＋史萊姆十種互動輪播",
+  "versionCode": 144,
+  "versionName": "2.4.4",
+  "notes": "聖誕樹模式入口整理：系統選單移除、圖鑑展示圖點入、模式內回首頁",
   "changelog": [
-    "聖誕樹模式：背景建築固定不飄動，史萊姆十種互動輪播（跳舞/堆雪人/抱圈轉圈/丟雪球/滑雪橇/唱歌/交換禮物/圍圈/疊羅漢/仙女棒）",
+    "聖誕樹模式入口整理：系統選單移除入口（頂部按鈕保留），耶誕樹圖鑑點詳情展示圖直接以該棵樹進入聖誕樹模式，模式內新增「回首頁」按鈕",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Christmas Tree Mode: background buildings now stay fixed instead of drifting, and the slimes cycle through ten interactions (dancing / building a snowman / spinning in pairs / snowball fight / sledding / singing / gift exchange / circle dance / slime pyramid / sparklers)",
+    "Christmas Tree Mode entry cleanup: removed from the system menu (top button kept), tap a tree's preview in the atlas to enter Tree Mode showing that tree, and a Home button was added inside Tree Mode",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.3/PIXEL_ODYSSEY_v146.apk",
-  "apkSize": 2561800
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.4/PIXEL_ODYSSEY_v147.apk",
+  "apkSize": 2512528
 }
