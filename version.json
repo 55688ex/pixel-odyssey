@@ -1,1 +1,1 @@
-{"versionCode": 104, "versionName": "2.0.4", "notes": "使用者說明書加回首頁按鈕", "changelog": ["使用者說明書左上角與底部加「← 回首頁」按鈕，看完說明書回得去首頁"], "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.0.4/PIXEL_ODYSSEY_v107.apk"}
+{"apkUrl":"https://github.com/55688ex/pixel-odyssey/releases/download/v2.0.4/PIXEL_ODYSSEY_v107.apk","changelog":["使用者說明書左上角與底部加「← 回首頁」按鈕，看完說明書回得去首頁","修復「立即下載新版」按了沒反應","下載時遊戲裡顯示進度條與百分比","下載完成自動跳出安裝畫面，覆蓋安裝存檔保留","第一次更新需允許「安裝未知應用程式」一次"],"notes":"說明書加回首頁按鈕，下載顯示進度%並自動跳安裝","versionCode":104,"versionName":"2.0.4"}
