@@ -1,19 +1,21 @@
 {
-  "versionCode": 154,
-  "versionName": "2.5.4",
-  "notes": "星座鼓勵收下3秒關閉＋設計者首席VIP七彩雷射槍",
+  "versionCode": 155,
+  "versionName": "2.5.5",
+  "notes": "玩家戰力排行榜＋每月賽季神秘獎勵＋敵隊戰力與推薦門檻",
   "changelog": [
-    "每日星座鼓勵按「收下鼓勵」後顯示 3 秒倒數自動關閉，不再卡住畫面",
-    "設計者史萊姆專屬武器「設計者七彩雷射槍」登場：數值全武器最強，戰鬥發射綠/藍/紅/紫七彩隨機雷射光束；已領設計者史萊姆的舊存檔自動補發並裝備",
-    "設計者史萊姆稱號👑首席VIP貴賓，不上台表演，演唱會維持原五位偶像",
+    "新增玩家戰力排行榜：系統選單「🏆 排行榜」顯示前十名可翻頁，金銀銅前三、自己名次標亮；戰力＝隊伍總攻＋總血＋裝備＋粉絲＋難度加成，排名戰力優先、粉絲次之",
+    "每月賽季：月初開始、月底結束並顯示倒數，賽季獎勵不公開「猜猜我是誰？」神秘剪影；遊戲結束重開輸入暱稱上傳戰力（雲端後台尚未接通，成績先存本機排隊上傳）",
+    "戰力是闖關用的、粉絲負責開演唱會：敵隊戰力即時顯示，四難度推薦戰力門檻（簡單800/普通1400/困難2800/地獄5500）；每回合得經驗自動升級，裝備戰力計入總戰力，武器庫顯示裝上增加多少戰力",
+    "區域限定掉落：裝備分北/中/南/東/離島限定，系統選單可選刷裝備區域先去哪區刷",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Daily zodiac encouragement now shows a 3-second countdown and closes automatically after you tap Accept",
-    "Designer Slime exclusive weapon 'Designer Rainbow Laser' arrives: strongest stats of all weapons, firing green/blue/red/purple rainbow laser beams in battle; existing saves that already claimed the Designer Slime get it backfilled and equipped",
-    "Designer Slime is now titled Chief VIP Guest and does not perform on stage; concerts keep the original five idols",
+    "New player power leaderboard: System menu '🏆 Leaderboard' shows the top 10 with paging, gold/silver/bronze top 3 and your rank highlighted; power = team ATK + HP + equipment + fans + difficulty bonus, ranked by power first, fans second",
+    "Monthly seasons run from the 1st to month end with a countdown; the season reward stays secret behind a 'Who's that slime?' silhouette; enter a nickname after an ending restart to submit your power (cloud backend not connected yet — scores save locally and queue for upload)",
+    "Power clears stages, fans unlock concerts: live enemy team power display and recommended thresholds (Easy 800 / Normal 1400 / Hard 2800 / Hell 5500); party gains EXP every round and auto-levels, equipment power counts toward total power, and the weapon vault previews how much power equipping adds",
+    "Region-locked drops: equipment is split across North/Central/South/East/Islands; pick a farming region in the system menu to hunt there first",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.4/PIXEL_ODYSSEY_v157.apk",
-  "apkSize": 3864492
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.5/PIXEL_ODYSSEY_v158.apk",
+  "apkSize": 3872853
 }
