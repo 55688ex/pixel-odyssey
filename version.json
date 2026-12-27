@@ -1,17 +1,17 @@
 {
-  "versionCode": 160,
-  "versionName": "2.6.0",
-  "notes": "排行榜回上頁、敵人圖鑑建議刷怪等級",
+  "versionCode": 161,
+  "versionName": "2.6.1",
+  "notes": "修選單重疊、系統瘦身常用功能移左選單",
   "changelog": [
-    "排行榜加醒目「← 回上頁」（頂部黏性＋底部按鈕），點外面或返回鍵也可關，不再卡住",
-    "敵人圖鑑每隻怪標示建議刷怪等級，卡片與詳情都看得到",
+    "修選單重疊：開選單時戰力條與時鐘隱藏，選單不超出畫面、關閉鈕黏性可見可捲動",
+    "刷裝備區域、排行榜、設定名字、星座與星座鼓勵移到左邊選單，系統選單瘦身",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Leaderboard now has a prominent Back button (sticky top + bottom); tap outside or press Back to close",
-    "Enemy atlas shows a recommended farming level for every monster, on cards and in details",
+    "Fixed menu overlap: power bar and clock hide while a menu is open; menus stay on screen with a sticky close button and scrolling",
+    "Farm region, leaderboard, player name, zodiac and zodiac encouragement moved to the left menu; system menu slimmed down",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.0/PIXEL_ODYSSEY_v163.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.1/PIXEL_ODYSSEY_v164.apk",
   "apkSize": 3889489
 }
