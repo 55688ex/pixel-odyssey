@@ -1,19 +1,17 @@
 {
-  "versionCode": 159,
-  "versionName": "2.5.9",
-  "notes": "武器疊加成上面、左上角等級戰力、我方敵隊戰力常駐條",
+  "versionCode": 160,
+  "versionName": "2.6.0",
+  "notes": "排行榜回上頁、敵人圖鑑建議刷怪等級",
   "changelog": [
-    "武器折疊疊在左下角加成上面，不再吃角色名牌字，選單互斥維持",
-    "左上角選單顯示目前等級與總戰力，點開下拉；角色頁顯示戰力拆解",
-    "頂部常駐條醒目顯示我方戰力 vs 敵隊戰力，即時更新",
+    "排行榜加醒目「← 回上頁」（頂部黏性＋底部按鈕），點外面或返回鍵也可關，不再卡住",
+    "敵人圖鑑每隻怪標示建議刷怪等級，卡片與詳情都看得到",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Weapon fold now stacks above the bonus bar at bottom-left, no longer covering character nameplates; menus stay mutually exclusive",
-    "Top-left menu shows current level and total power; tap to open the dropdown; character panel shows the power breakdown",
-    "Persistent top bar prominently shows your power vs enemy power, updated live",
+    "Leaderboard now has a prominent Back button (sticky top + bottom); tap outside or press Back to close",
+    "Enemy atlas shows a recommended farming level for every monster, on cards and in details",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.9/PIXEL_ODYSSEY_v162.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.0/PIXEL_ODYSSEY_v163.apk",
   "apkSize": 3889489
 }
