@@ -1,19 +1,19 @@
 {
-  "versionCode": 162,
-  "versionName": "2.6.2",
-  "notes": "名字只設定一次、重開自動上傳戰力、系統結束遊戲",
+  "versionCode": 163,
+  "versionName": "2.6.3",
+  "notes": "修問卷不跳：已過簡單進遊戲跳問卷，左選單與系統有問卷入口",
   "changelog": [
-    "名字只設定一次：設過之後進遊戲、排行榜、結局都不再跳出名字設定",
-    "排行榜只留上傳戰力按鈕；重開進遊戲自動上傳戰力，不用手動",
-    "系統選單最底下加「結束遊戲（上傳戰力）」：先上傳戰力再回首頁",
+    "修問卷不跳：已過完簡單模式但還沒填問卷的人，進遊戲會跳出問卷，填完送設計者史萊姆、之後不再跳",
+    "左邊選單與系統選單加「玩家問卷」入口，未填完時看得到、填完消失",
+    "問卷不強制：可按「← 返回」或「跳過」離開，之後從選單入口再填也可以",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Set your name once only: after that, entering the game, leaderboard and ending never pop the name setup again",
-    "Leaderboard keeps only the Upload Power button; power auto-uploads when you restart / enter the game",
-    "System menu bottom adds End Game (Upload Power): uploads power, then back to title",
+    "Survey fix: if you cleared Easy but never took the survey, it now pops up when you enter the game; finish it for the designer slime and it never pops again",
+    "Player Survey entry added to the left menu and System menu, visible until completed",
+    "Survey is not forced: tap Back or Skip to leave, and fill it later from the menu entry",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.2/PIXEL_ODYSSEY_v165.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.3/PIXEL_ODYSSEY_v166.apk",
   "apkSize": 3893585
 }
