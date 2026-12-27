@@ -1,15 +1,15 @@
 {
-  "versionCode": 149,
-  "versionName": "2.4.9",
-  "notes": "台北大巨蛋35秒導播演唱會：程式運鏡＋100句垃圾話泡泡",
+  "versionCode": 150,
+  "versionName": "2.5.0",
+  "notes": "十場地舞台模式：九場地空場館圖＋依容量縮放觀眾＋全場地35秒導播演唱會",
   "changelog": [
-    "台北大巨蛋舞台登場：場地圖鑑換上大巨蛋空場館明信片，演唱會35秒導播時間軸（斷電倒數→花道推近Turn it up→FEVER彈跳SLIME OVERDRIVE→煙火SOLD OUT→安可蓄力聚光燈→最終爆發→謝幕多角度淡出），座位史萊姆揮螢光棒、三螢幕輪替特寫，每畫面100句中英垃圾話泡泡輪播；其他場地維持28秒",
+    "十場地舞台登場：Zepp New Taipei、台北流行音樂中心、高雄海音館、新莊體育館、林口體育館、高雄巨蛋、台北小巨蛋、南港展覽館、高雄世運主場館各換上空場館明信片（三面螢幕寫場地名），演唱會全場地35秒導播時間軸＋三螢幕特寫＋100句垃圾話，座位史萊姆密度依容量縮放（小場地少而近、大場地多而滿）",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Taipei Dome stage arrives: empty-hall postcard in the venue atlas and a 35-second director-cut concert (blackout countdown, runway push-in Turn it up, FEVER SLIME OVERDRIVE, fireworks SOLD OUT, encore charge spotlight, final burst, multi-angle curtain call fade), seat slimes waving light sticks, rotating triple-screen close-ups, and 100 zh/en trash-talk bubbles on every screen; other venues stay 28 seconds",
+    "All ten venue stages arrive: Zepp New Taipei, Taipei Music Center, Kaohsiung Music Center, Xinzhuang Gymnasium, Linkou Gymnasium, Kaohsiung Arena, Taipei Arena, Nangang Exhibition Hall and Kaohsiung National Stadium get empty-hall postcards with the venue name on the center screen; every venue now plays the 35-second director-cut concert with triple-screen close-ups and 100 trash-talk lines, and seat-slime density scales with capacity (small halls fewer and closer, stadiums fuller)",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.9/PIXEL_ODYSSEY_v152.apk",
-  "apkSize": 2721628
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.0/PIXEL_ODYSSEY_v153.apk",
+  "apkSize": 3852124
 }
