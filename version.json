@@ -1,15 +1,15 @@
 {
-  "versionCode": 150,
-  "versionName": "2.5.0",
-  "notes": "十場地舞台模式：九場地空場館圖＋依容量縮放觀眾＋全場地35秒導播演唱會",
+  "versionCode": 151,
+  "versionName": "2.5.1",
+  "notes": "耶誕樹光暈造型：粉紅愛心、冰藍雪花、金色太陽、紫羅蘭星雲等依樹風格發光",
   "changelog": [
-    "十場地舞台登場：Zepp New Taipei、台北流行音樂中心、高雄海音館、新莊體育館、林口體育館、高雄巨蛋、台北小巨蛋、南港展覽館、高雄世運主場館各換上空場館明信片（三面螢幕寫場地名），演唱會全場地35秒導播時間軸＋三螢幕特寫＋100句垃圾話，座位史萊姆密度依容量縮放（小場地少而近、大場地多而滿）",
+    "耶誕樹背景光暈換造型：粉紅色樹是粉紅愛心光（只有粉紅做愛心），冰藍雪花、金色太陽放射、紫羅蘭星雲旋渦、彩虹同心環、櫻花花瓣、火山火焰、極光波浪、機械齒輪、哥德月亮等依每棵樹風格發光，戰鬥背景、聖誕樹模式與圖鑑同步",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "All ten venue stages arrive: Zepp New Taipei, Taipei Music Center, Kaohsiung Music Center, Xinzhuang Gymnasium, Linkou Gymnasium, Kaohsiung Arena, Taipei Arena, Nangang Exhibition Hall and Kaohsiung National Stadium get empty-hall postcards with the venue name on the center screen; every venue now plays the 35-second director-cut concert with triple-screen close-ups and 100 trash-talk lines, and seat-slime density scales with capacity (small halls fewer and closer, stadiums fuller)",
+    "Christmas tree halo glows get shapes: pink trees glow as a pink heart (only pink is a heart), ice-blue snowflake, golden sunburst, violet nebula spiral, rainbow rings, sakura petals, volcano flame, aurora waves, clockwork gear, gothic moon and more matched to each tree style, across battle backgrounds, Tree Mode and the atlas",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.0/PIXEL_ODYSSEY_v153.apk",
-  "apkSize": 3852124
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.1/PIXEL_ODYSSEY_v154.apk",
+  "apkSize": 3856220
 }
