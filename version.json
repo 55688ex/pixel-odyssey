@@ -1,17 +1,19 @@
 {
-  "versionCode": 158,
-  "versionName": "2.5.8",
-  "notes": "武器列移左下角、選單互斥、生日月份星座",
+  "versionCode": 159,
+  "versionName": "2.5.9",
+  "notes": "武器疊加成上面、左上角等級戰力、我方敵隊戰力常駐條",
   "changelog": [
-    "武器 0/5 移到左下角加成旁邊，選單一次只能開一個（開武器關加成、開加成關武器、頂部選單同理）",
-    "寫名字時可選生日月份（1–12 月），星座鼓勵依生日月份，存檔保留",
+    "武器折疊疊在左下角加成上面，不再吃角色名牌字，選單互斥維持",
+    "左上角選單顯示目前等級與總戰力，點開下拉；角色頁顯示戰力拆解",
+    "頂部常駐條醒目顯示我方戰力 vs 敵隊戰力，即時更新",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Weapons 0/5 moved to the bottom-left beside the bonus bar; only one menu opens at a time (weapons, bonus and top menus close each other)",
-    "Pick your birth month (1–12) when setting your name; zodiac encouragement follows it and it is saved",
+    "Weapon fold now stacks above the bonus bar at bottom-left, no longer covering character nameplates; menus stay mutually exclusive",
+    "Top-left menu shows current level and total power; tap to open the dropdown; character panel shows the power breakdown",
+    "Persistent top bar prominently shows your power vs enemy power, updated live",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.8/PIXEL_ODYSSEY_v161.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.9/PIXEL_ODYSSEY_v162.apk",
   "apkSize": 3889489
 }
