@@ -1,17 +1,19 @@
 {
-  "versionCode": 167,
-  "versionName": "2.6.7",
-  "notes": "修聖誕樹模式三倍速當掉、問卷只跳一次",
+  "versionCode": 168,
+  "versionName": "2.6.8",
+  "notes": "排行榜雲端接通、問卷自動上傳、聖誕樹模式三倍速再修",
   "changelog": [
-    "修聖誕樹模式三倍速當掉：樹模式改節流繪製、主遊戲不再疊畫，小遊戲離開樹模式才開始",
-    "玩家問卷只自動跳一次：填完/跳過/返回後不再跳，入口保留到填完為止",
+    "排行榜雲端接通：戰力與粉絲自動上傳，全玩家一起排名，不再只有自己一個",
+    "玩家問卷填完自動匿名上傳給作者統計，不顯示在遊戲裡",
+    "聖誕樹模式三倍速再修：樹模式期間主遊戲完全暫停計算，只累積掛機金幣",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Fixed Tree Mode freezing at x3 speed: throttled tree rendering, no stacked mini-games underneath",
-    "Player survey now auto-pops only once: after finishing/skipping/back it never pops again; entry stays until completed",
+    "Cloud leaderboard connected: power & fans upload automatically, all players ranked together",
+    "Player survey uploads anonymously for author stats, never shown in game",
+    "Tree Mode x3 freeze fix: main game fully pauses while Tree Mode is open, idle coins still accrue",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.7/PIXEL_ODYSSEY_v170.apk",
-  "apkSize": 3901868
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.8/PIXEL_ODYSSEY_v171.apk",
+  "apkSize": 3930627
 }
