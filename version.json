@@ -1,17 +1,19 @@
 {
-  "versionCode": 153,
-  "versionName": "2.5.3",
-  "notes": "玩家問卷＋設計者史萊姆：答完送黃色 Mika 簽名版最強史萊姆",
+  "versionCode": 154,
+  "versionName": "2.5.4",
+  "notes": "星座鼓勵收下3秒關閉＋設計者首席VIP七彩雷射槍",
   "changelog": [
-    "玩家問卷登場：第一次簡單難度結局後跳出 10 題問卷（年紀/男女/地區/好玩內容/不好玩內容/整體好玩度/難度/畫面/推薦意願各五選項＋心得建議自由填寫），答案只存手機不外傳；答完送設計者史萊姆——黃色無敵星星一直閃爍、Mika ✦ Design 簽名版、能力全角色最強，加入隊伍與角色圖鑑（154 名）",
-    "南瓜造型加黑色眼睛與嘴巴，萬聖節 feel 但保留聖誕帽與雪花，聖誕節本體不變",
+    "每日星座鼓勵按「收下鼓勵」後顯示 3 秒倒數自動關閉，不再卡住畫面",
+    "設計者史萊姆專屬武器「設計者七彩雷射槍」登場：數值全武器最強，戰鬥發射綠/藍/紅/紫七彩隨機雷射光束；已領設計者史萊姆的舊存檔自動補發並裝備",
+    "設計者史萊姆稱號👑首席VIP貴賓，不上台表演，演唱會維持原五位偶像",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Player survey arrives: after your first Easy ending, answer 10 questions (age/gender/region/most fun/least fun/overall fun/difficulty/visuals/recommendation, five options each, plus free-text feedback); answers stay on your phone. Finish to receive the Designer Slime — yellow invincible-star sparkle, Mika ✦ Design signature edition, strongest stats of all characters, joins your party and the character atlas (154 total)",
-    "Pumpkin trees now have black eyes and mouth for Halloween feel, keeping the Santa hat and snowflakes — Christmas at heart",
+    "Daily zodiac encouragement now shows a 3-second countdown and closes automatically after you tap Accept",
+    "Designer Slime exclusive weapon 'Designer Rainbow Laser' arrives: strongest stats of all weapons, firing green/blue/red/purple rainbow laser beams in battle; existing saves that already claimed the Designer Slime get it backfilled and equipped",
+    "Designer Slime is now titled Chief VIP Guest and does not perform on stage; concerts keep the original five idols",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.3/PIXEL_ODYSSEY_v156.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.4/PIXEL_ODYSSEY_v157.apk",
   "apkSize": 3864492
 }
