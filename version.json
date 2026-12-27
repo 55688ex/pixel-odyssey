@@ -1,17 +1,15 @@
 {
-  "versionCode": 171,
-  "versionName": "2.7.1",
-  "notes": "線上聊天室：快速發言打招呼",
+  "versionCode": 172,
+  "versionName": "2.7.2",
+  "notes": "宜蘭太平山像素版背景加入圖鑑",
   "changelog": [
-    "新增線上聊天室（左下角💬聊天）：快速發言嗨、大家好、晚安等問候，也可自由輸入",
-    "最新50則幾秒自動刷新、玩家名字顯示、髒話過濾",
+    "宜蘭太平山像素版背景：太平山國家森林遊樂區招牌與貓頭鷹，圖鑑明信片第51張",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New online chat (bottom-left 💬 Chat): quick greetings like Hi, Hello, Good night, plus free text",
-    "Latest 50 messages auto-refresh, player names shown, profanity filter",
+    "Yilan Taipingshan pixel background: forest recreation area sign and owl, postcard No.51",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.1/PIXEL_ODYSSEY_v174.apk",
-  "apkSize": 3932033
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.2/PIXEL_ODYSSEY_v175.apk",
+  "apkSize": 3951185
 }
