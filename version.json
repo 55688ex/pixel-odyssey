@@ -1,15 +1,17 @@
 {
-  "versionCode": 166,
-  "versionName": "2.6.6",
-  "notes": "玩家問卷第5題新增「無，都好玩」選項",
+  "versionCode": 167,
+  "versionName": "2.6.7",
+  "notes": "修聖誕樹模式三倍速當掉、問卷只跳一次",
   "changelog": [
-    "玩家問卷第 5 題「覺得最不好玩的內容？」新增選項「無，都好玩」，都好玩就選它！",
+    "修聖誕樹模式三倍速當掉：樹模式改節流繪製、主遊戲不再疊畫，小遊戲離開樹模式才開始",
+    "玩家問卷只自動跳一次：填完/跳過/返回後不再跳，入口保留到填完為止",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Player survey Q5 'What content is the least fun?' now has a 'None, all fun!' option",
+    "Fixed Tree Mode freezing at x3 speed: throttled tree rendering, no stacked mini-games underneath",
+    "Player survey now auto-pops only once: after finishing/skipping/back it never pops again; entry stays until completed",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.6/PIXEL_ODYSSEY_v169.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.7/PIXEL_ODYSSEY_v170.apk",
   "apkSize": 3901868
 }
