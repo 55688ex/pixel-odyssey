@@ -1,15 +1,15 @@
 {
-  "versionCode": 164,
-  "versionName": "2.6.4",
-  "notes": "聖誕樹避廣告牆：有廣告牆時戰鬥聖誕樹縮小不被擋，聖誕樹模式維持大樹",
+  "versionCode": 165,
+  "versionName": "2.6.5",
+  "notes": "新小遊戲電光塔防禦：自動放電守主堡、血量換錢、打怪掉裝備",
   "changelog": [
-    "聖誕樹避廣告牆：有廣告牆的時候，戰鬥背景的聖誕樹會縮小到廣告牆下方，整棵樹都看得到、不再被擋住；聖誕樹模式一樣很大，不縮小",
+    "新小遊戲「電光塔防禦」（第31款）：中央水晶主堡圓圈射程自動連鎖放電，一大群怪湧入別讓牠們打到主堡，主堡剩多少血換多少錢，打怪還會掉裝備入庫；地上四排黑色格子四隻偶像站格防禦、第五隻守寶，預設全自動，也可切手動靠近圓圈按一下放電看手速",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Christmas tree avoids the ad billboard: while the billboard is up, the battle backdrop tree shrinks below it so the whole tree stays visible; Tree Mode keeps the big tree",
+    "New mini-game Electric Tower Defense (31st): the crystal base auto chain-zaps inside its range circle as a swarm rushes in; remaining base HP converts to money and kills drop real equipment into your vault. Four idols hold the black grid rows, the fifth guards the treasure. Auto by default; manual: tap near the circle to discharge at hand speed",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.4/PIXEL_ODYSSEY_v167.apk",
-  "apkSize": 3889369
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.5/PIXEL_ODYSSEY_v168.apk",
+  "apkSize": 3901868
 }
