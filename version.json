@@ -1,15 +1,17 @@
 {
-  "versionCode": 152,
-  "versionName": "2.5.2",
-  "notes": "橘色耶誕樹改南瓜萬聖節造型：南瓜燈光暈、藤蔓與小蝙蝠",
+  "versionCode": 153,
+  "versionName": "2.5.3",
+  "notes": "玩家問卷＋設計者史萊姆：答完送黃色 Mika 簽名版最強史萊姆",
   "changelog": [
-    "橘色耶誕樹換南瓜萬聖節造型：糖果屋、火山、楓葉、熱氣球、圖騰、鳳凰六棵橘色系樹的背景光暈改成南瓜燈（發光三角眼、鋸齒咧嘴、綠色藤蔓與小蝙蝠），聖誕混搭萬聖節，戰鬥背景、聖誕樹模式與圖鑑同步；粉紅愛心等其他造型不變",
+    "玩家問卷登場：第一次簡單難度結局後跳出 10 題問卷（年紀/男女/地區/好玩內容/不好玩內容/整體好玩度/難度/畫面/推薦意願各五選項＋心得建議自由填寫），答案只存手機不外傳；答完送設計者史萊姆——黃色無敵星星一直閃爍、Mika ✦ Design 簽名版、能力全角色最強，加入隊伍與角色圖鑑（154 名）",
+    "南瓜造型加黑色眼睛與嘴巴，萬聖節 feel 但保留聖誕帽與雪花，聖誕節本體不變",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Orange Christmas trees get a Halloween pumpkin look: the candy house, volcano, maple, balloon, totem and phoenix trees now glow as jack-o'-lanterns (glowing triangle eyes, jagged grin, green vines and tiny bats), Christmas meets Halloween across battle backgrounds, Tree Mode and the atlas; the pink heart and other shapes are unchanged",
+    "Player survey arrives: after your first Easy ending, answer 10 questions (age/gender/region/most fun/least fun/overall fun/difficulty/visuals/recommendation, five options each, plus free-text feedback); answers stay on your phone. Finish to receive the Designer Slime — yellow invincible-star sparkle, Mika ✦ Design signature edition, strongest stats of all characters, joins your party and the character atlas (154 total)",
+    "Pumpkin trees now have black eyes and mouth for Halloween feel, keeping the Santa hat and snowflakes — Christmas at heart",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.2/PIXEL_ODYSSEY_v155.apk",
-  "apkSize": 3853236
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.3/PIXEL_ODYSSEY_v156.apk",
+  "apkSize": 3864492
 }
