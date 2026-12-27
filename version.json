@@ -1,19 +1,17 @@
 {
-  "versionCode": 175,
-  "versionName": "2.7.5",
-  "notes": "結算頁只跳一次＋敵人變弱經驗翻倍",
+  "versionCode": 176,
+  "versionName": "2.7.6",
+  "notes": "聖誕樹掛機模式精簡不吃資源",
   "changelog": [
-    "修 SUPER IDOL FINALE 結算頁一直跳出來：普通→困難、困難→地獄每個難度轉換只跳一次，進新難度後不再重複，存檔記住",
-    "平衡：敵人實力調降（約玩家七八成、最高九成），困難/地獄更好推進",
-    "每回合經驗翻倍，隊伍等級與戰力成長加快",
+    "聖誕樹模式改精簡掛機：主遊戲完全暫停計算、只結算掛機收益，不吃資源防當機",
+    "樹動畫降為 10fps＋半解析度、雪花粒子最少、存檔與輪詢節流，長時間掛著更省電穩定",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Fixed SUPER IDOL FINALE result screen popping up repeatedly: each difficulty transition (Normal to Hard, Hard to Hell) shows exactly once and is remembered in the save",
-    "Balance: enemy strength lowered (about 70-80% of player power, max 90%), Hard/Hell easier to push",
-    "Round EXP doubled so team level and power grow faster",
+    "Christmas tree mode is now a lean idle mode: main game fully pauses, only idle rewards accrue, minimal resource use to prevent freezes",
+    "Tree animation at 10fps and half resolution, minimal snow particles, throttled saves and polling for stable long idle sessions",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.5/PIXEL_ODYSSEY_v178.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.6/PIXEL_ODYSSEY_v179.apk",
   "apkSize": 3959377
 }
