@@ -1,19 +1,15 @@
 {
-  "versionCode": 163,
-  "versionName": "2.6.3",
-  "notes": "修問卷不跳：已過簡單進遊戲跳問卷，左選單與系統有問卷入口",
+  "versionCode": 164,
+  "versionName": "2.6.4",
+  "notes": "聖誕樹避廣告牆：有廣告牆時戰鬥聖誕樹縮小不被擋，聖誕樹模式維持大樹",
   "changelog": [
-    "修問卷不跳：已過完簡單模式但還沒填問卷的人，進遊戲會跳出問卷，填完送設計者史萊姆、之後不再跳",
-    "左邊選單與系統選單加「玩家問卷」入口，未填完時看得到、填完消失",
-    "問卷不強制：可按「← 返回」或「跳過」離開，之後從選單入口再填也可以",
+    "聖誕樹避廣告牆：有廣告牆的時候，戰鬥背景的聖誕樹會縮小到廣告牆下方，整棵樹都看得到、不再被擋住；聖誕樹模式一樣很大，不縮小",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Survey fix: if you cleared Easy but never took the survey, it now pops up when you enter the game; finish it for the designer slime and it never pops again",
-    "Player Survey entry added to the left menu and System menu, visible until completed",
-    "Survey is not forced: tap Back or Skip to leave, and fill it later from the menu entry",
+    "Christmas tree avoids the ad billboard: while the billboard is up, the battle backdrop tree shrinks below it so the whole tree stays visible; Tree Mode keeps the big tree",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.3/PIXEL_ODYSSEY_v166.apk",
-  "apkSize": 3893585
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.4/PIXEL_ODYSSEY_v167.apk",
+  "apkSize": 3889369
 }
