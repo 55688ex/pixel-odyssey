@@ -1,15 +1,15 @@
 {
-  "versionCode": 148,
-  "versionName": "2.4.8",
-  "notes": "聯絡作者信箱一鍵複製，檢查更新底部兩排同款式",
+  "versionCode": 149,
+  "versionName": "2.4.9",
+  "notes": "台北大巨蛋舞台：空場館＋座位史萊姆揮螢光棒＋三螢幕特寫",
   "changelog": [
-    "檢查更新底部改兩排：上排 GitHub 手動更新＋複製連結，下排聯絡作者 pixelody.tw@gmail.com＋黃色「一鍵複製信箱」大按鈕，點信箱也可複製，複製成功有提示",
+    "台北大巨蛋舞台登場：場地圖鑑換上大巨蛋空場館明信片，演唱會時座位滿滿史萊姆揮螢光棒、五隻偶像上台表演，左中右三面螢幕輪流特寫三位成員",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Update screen bottom is now two matching rows: GitHub manual update + copy link on top, contact pixelody.tw@gmail.com + a big yellow Copy Email button below — tap the email to copy too, with a copied confirmation",
+    "Taipei Dome stage arrives: the venue atlas now shows the empty Dome hall postcard, and during the concert the seats fill with slimes waving light sticks, five idols perform on stage, and the left/center/right screens rotate close-ups of three members",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.8/PIXEL_ODYSSEY_v151.apk",
-  "apkSize": 2570076
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.9/PIXEL_ODYSSEY_v152.apk",
+  "apkSize": 2713436
 }
