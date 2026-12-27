@@ -1,15 +1,15 @@
 {
-  "versionCode": 145,
-  "versionName": "2.4.5",
-  "notes": "節奏放慢：0.5倍速戰鬥場景至少停留25秒，聖誕樹模式每棵25秒",
+  "versionCode": 146,
+  "versionName": "2.4.6",
+  "notes": "新增演唱會場地圖鑑：台灣十場地明信片，點明信片進場演出",
   "changelog": [
-    "節奏放慢：0.5倍速下戰鬥場景（縣市/耶誕樹背景）至少停留25秒再切換，自動小遊戲間隔同步放慢（x1/x3等比例）；聖誕樹模式每棵停留25秒，60種不重複輪播",
+    "新增演唱會場地圖鑑（圖鑑資料庫）：台灣十場地 Lv1–10 依粉絲數解鎖，卡片為實際場地圖縮圖、未解鎖灰階寫條件；點卡看明信片詳情（金框、郵票、郵戳、書法場地名、等級稀有度、地址/容量/解鎖粉絲、翻面偶像留言），點明信片直接進入巨星降臨演唱會該場地演出，未解鎖提示還差多少粉絲",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Slower pacing: at 0.5x speed battle scenes (county/tree backdrops) now stay at least 25 seconds before switching and auto mini-game intervals slow down to match (x1/x3 scale proportionally); Tree Mode shows each tree for 25 seconds, all 60 shuffled with no repeats",
+    "New Concert Venue Atlas (in the Atlas Database): ten Taiwan venues Lv1-10 unlocked by fans, cards show real venue art thumbnails with locked ones grayscale; tap a card for a postcard detail (gold frame, stamp, postmark, calligraphy name, level rarity, address/capacity/unlock fans, flip for an idol message), tap the postcard to enter the superstar concert at that venue, locked venues show how many fans are still needed",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.5/PIXEL_ODYSSEY_v148.apk",
-  "apkSize": 2512528
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.6/PIXEL_ODYSSEY_v149.apk",
+  "apkSize": 2534324
 }
