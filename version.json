@@ -1,13 +1,15 @@
 {
   "versionCode": 173,
   "versionName": "2.7.3",
-  "notes": "首頁不顯示聊天室，進遊戲才顯示",
+  "notes": "首頁不顯示聊天室；排行榜同名去重",
   "changelog": [
     "首頁不顯示聊天室按鈕，進遊戲後才顯示左下角聊天",
+    "排行榜同名直接蓋掉保留最高戰力，不再出現兩筆",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
     "Chat button hidden on title screen, shown after entering the game",
+    "Leaderboard dedupes same name, keeping highest power",
     "Contact: pixelody.tw@gmail.com"
   ],
   "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.3/PIXEL_ODYSSEY_v176.apk",
