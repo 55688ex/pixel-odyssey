@@ -1,19 +1,17 @@
 {
-  "versionCode": 170,
-  "versionName": "2.7.0",
-  "notes": "設計者 Mika 重開不再消失，常駐隊伍上陣",
+  "versionCode": 171,
+  "versionName": "2.7.1",
+  "notes": "線上聊天室：快速發言打招呼",
   "changelog": [
-    "修設計者史萊姆 Mika 重開遊戲消失：進遊戲讀主存檔、舊存檔自動補回",
-    "設計者 Mika 常駐隊伍第一位上陣，角色圖鑑已獲得顯示",
-    "已擁有不跳問卷；角色消失可重填問卷拿回",
+    "新增線上聊天室（左下角💬聊天）：快速發言嗨、大家好、晚安等問候，也可自由輸入",
+    "最新50則幾秒自動刷新、玩家名字顯示、髒話過濾",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Designer Mika no longer vanishes on restart: main save loads on entry, old saves backfilled",
-    "Designer Mika is permanent first field member, shown owned in character atlas",
-    "No survey when owned; refill survey to reclaim if missing",
+    "New online chat (bottom-left 💬 Chat): quick greetings like Hi, Hello, Good night, plus free text",
+    "Latest 50 messages auto-refresh, player names shown, profanity filter",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.0/PIXEL_ODYSSEY_v173.apk",
-  "apkSize": 3934723
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.1/PIXEL_ODYSSEY_v174.apk",
+  "apkSize": 3932033
 }
