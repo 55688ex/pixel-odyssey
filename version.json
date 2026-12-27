@@ -1,19 +1,19 @@
 {
-  "versionCode": 156,
-  "versionName": "2.5.6",
-  "notes": "敵人圖庫＋裝備特殊效果＋酸民史萊姆敵人",
+  "versionCode": 157,
+  "versionName": "2.5.7",
+  "notes": "玩家名字設定：名字＋#標籤，隨機生成",
   "changelog": [
-    "新增敵人圖庫：圖鑑資料庫點敵人看它會掉什麼裝備、裝上加多少戰力、特殊效果；28 隻敵人一半是酸民史萊姆（酸民台南蔡衣伶、酸民台北蘇打酸、酸民總司令等，含設定與垃圾話）",
-    "裝備特殊效果真的生效：攻擊強化/防禦強化/補血/加速嗜血/暴擊/護盾/吸血/減速敵人，強度依稀有度；武器庫與敵人圖庫都看得到效果說明",
-    "右下角武器狀態「武器 0/5」起跳，撿到武器變 1/5，點開看五名角色的武器與效果",
+    "進遊戲先設定玩家名字（排行榜用）：15 字內中英文大小寫符號都可以，後面加 # 與 2–4 字標籤（預設 TW，如 Mika#TW）不會搞混；系統選單可改名，舊暱稱自動保留",
+    "隨機生成名字：台灣地名＋團體或歌手＋心情組合（五萬多種變化），# 後面標籤也隨機，不容易重複",
+    "排行榜前十名顯示戰力跟粉絲數，依戰力優先、粉絲次之排行",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New Enemy Atlas: tap an enemy in the Atlas Database to see its equipment drops, equip power and special effects; half of the 28 enemies are sour-hater slimes with personas and trash talk",
-    "Equipment special effects now really work in battle: Attack Up / Defense Up / Healing / Bloodlust Haste / Critical / Shield / Lifesteal / Slow, scaling with rarity; shown in the weapon vault and enemy atlas",
-    "Bottom-right weapon status starts at Weapons 0/5 and rises as you pick up weapons; tap to see all five slots and their effects",
+    "Set your player name on entry (for the leaderboard): up to 15 characters in Chinese/English/symbols, plus a 2–4 character #tag (default TW, e.g. Mika#TW); rename anytime in the system menu, old nicknames are kept",
+    "Random name generator: Taiwan place + group or singer + mood (50,000+ combinations) with a random #tag, so duplicates are unlikely",
+    "Leaderboard top 10 shows power and fans, ranked by power first and fans second",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.6/PIXEL_ODYSSEY_v159.apk",
-  "apkSize": 3878349
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.7/PIXEL_ODYSSEY_v160.apk",
+  "apkSize": 3885273
 }
