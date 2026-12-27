@@ -1,17 +1,19 @@
 {
-  "versionCode": 176,
-  "versionName": "2.7.6",
-  "notes": "聖誕樹掛機模式精簡不吃資源",
+  "versionCode": 177,
+  "versionName": "2.7.7",
+  "notes": "聖誕樹精緻華麗版＋敵人戰力依玩家趴數",
   "changelog": [
-    "聖誕樹模式改精簡掛機：主遊戲完全暫停計算、只結算掛機收益，不吃資源防當機",
-    "樹動畫降為 10fps＋半解析度、雪花粒子最少、存檔與輪詢節流，長時間掛著更省電穩定",
+    "聖誕樹精緻華麗版：全解析度不再馬賽克，多層枝葉、緞帶燈串、光澤飾球、雪地反光、樹頂大星閃耀，120款全升級，掛機一樣精簡不吃資源",
+    "敵隊戰力＝我方全隊戰力×難度趴數（簡單80%/普通84%/困難87%/地獄90%），每一輪每一關都一樣，顯示戰力就是實際強度",
+    "敗率校準：簡單約10%、普通約30%、困難約40%、地獄約50%會輸重來，偶爾死掉是正常的",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Christmas tree mode is now a lean idle mode: main game fully pauses, only idle rewards accrue, minimal resource use to prevent freezes",
-    "Tree animation at 10fps and half resolution, minimal snow particles, throttled saves and polling for stable long idle sessions",
+    "Luxury Christmas trees: full resolution, no more mosaic; layered branches, ribbon garlands, glossy ornaments, snow reflection and a shining top star across all 120 styles, still lean idle mode",
+    "Enemy team power = your total power x difficulty percent (Easy 80% / Normal 84% / Hard 87% / Hell 90%) every round and stage; displayed power is the real strength",
+    "Defeat rates calibrated to about Easy 10% / Normal 30% / Hard 40% / Hell 50%",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.6/PIXEL_ODYSSEY_v179.apk",
-  "apkSize": 3959377
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.7/PIXEL_ODYSSEY_v180.apk",
+  "apkSize": 3956609
 }
