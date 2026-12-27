@@ -1,15 +1,15 @@
 {
-  "versionCode": 151,
-  "versionName": "2.5.1",
-  "notes": "耶誕樹光暈造型：粉紅愛心、冰藍雪花、金色太陽、紫羅蘭星雲等依樹風格發光",
+  "versionCode": 152,
+  "versionName": "2.5.2",
+  "notes": "橘色耶誕樹改南瓜萬聖節造型：南瓜燈光暈、藤蔓與小蝙蝠",
   "changelog": [
-    "耶誕樹背景光暈換造型：粉紅色樹是粉紅愛心光（只有粉紅做愛心），冰藍雪花、金色太陽放射、紫羅蘭星雲旋渦、彩虹同心環、櫻花花瓣、火山火焰、極光波浪、機械齒輪、哥德月亮等依每棵樹風格發光，戰鬥背景、聖誕樹模式與圖鑑同步",
+    "橘色耶誕樹換南瓜萬聖節造型：糖果屋、火山、楓葉、熱氣球、圖騰、鳳凰六棵橘色系樹的背景光暈改成南瓜燈（發光三角眼、鋸齒咧嘴、綠色藤蔓與小蝙蝠），聖誕混搭萬聖節，戰鬥背景、聖誕樹模式與圖鑑同步；粉紅愛心等其他造型不變",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Christmas tree halo glows get shapes: pink trees glow as a pink heart (only pink is a heart), ice-blue snowflake, golden sunburst, violet nebula spiral, rainbow rings, sakura petals, volcano flame, aurora waves, clockwork gear, gothic moon and more matched to each tree style, across battle backgrounds, Tree Mode and the atlas",
+    "Orange Christmas trees get a Halloween pumpkin look: the candy house, volcano, maple, balloon, totem and phoenix trees now glow as jack-o'-lanterns (glowing triangle eyes, jagged grin, green vines and tiny bats), Christmas meets Halloween across battle backgrounds, Tree Mode and the atlas; the pink heart and other shapes are unchanged",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.1/PIXEL_ODYSSEY_v154.apk",
-  "apkSize": 3856220
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.2/PIXEL_ODYSSEY_v155.apk",
+  "apkSize": 3853236
 }
