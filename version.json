@@ -1,15 +1,15 @@
 {
-  "versionCode": 147,
-  "versionName": "2.4.7",
-  "notes": "場地門檻降低＋粉絲增長加速，更快解鎖大場地",
+  "versionCode": 148,
+  "versionName": "2.4.8",
+  "notes": "聯絡作者信箱一鍵複製，檢查更新底部兩排同款式",
   "changelog": [
-    "場地解鎖門檻降低：Lv1–10 粉絲 0／100／200／350／500／700／900／1,200／1,600／2,000；粉絲增長加速：每回合 +5~15（依親密度與特訓）、小遊戲 +20~50、行程會議 +30~80、演唱會成功 +10%。場地圖鑑未解鎖顯示還差多少粉絲，手動開演冷卻 5 分鐘，自動會議觸發不變",
+    "檢查更新底部改兩排：上排 GitHub 手動更新＋複製連結，下排聯絡作者 pixelody.tw@gmail.com＋黃色「一鍵複製信箱」大按鈕，點信箱也可複製，複製成功有提示",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Lower venue unlock thresholds: Lv1-10 at 0/100/200/350/500/700/900/1,200/1,600/2,000 fans; faster fan growth: +5-15 per round (scaled by affinity and training), +20-50 per mini-game, +30-80 per schedule meeting, +10% for a successful concert. The venue atlas shows how many fans are still needed, manual concerts cool down for 5 minutes, automatic meetings unchanged",
+    "Update screen bottom is now two matching rows: GitHub manual update + copy link on top, contact pixelody.tw@gmail.com + a big yellow Copy Email button below — tap the email to copy too, with a copied confirmation",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.7/PIXEL_ODYSSEY_v150.apk",
-  "apkSize": 2534324
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.8/PIXEL_ODYSSEY_v151.apk",
+  "apkSize": 2570076
 }
