@@ -1,17 +1,19 @@
 {
-  "versionCode": 161,
-  "versionName": "2.6.1",
-  "notes": "修選單重疊、系統瘦身常用功能移左選單",
+  "versionCode": 162,
+  "versionName": "2.6.2",
+  "notes": "名字只設定一次、重開自動上傳戰力、系統結束遊戲",
   "changelog": [
-    "修選單重疊：開選單時戰力條與時鐘隱藏，選單不超出畫面、關閉鈕黏性可見可捲動",
-    "刷裝備區域、排行榜、設定名字、星座與星座鼓勵移到左邊選單，系統選單瘦身",
+    "名字只設定一次：設過之後進遊戲、排行榜、結局都不再跳出名字設定",
+    "排行榜只留上傳戰力按鈕；重開進遊戲自動上傳戰力，不用手動",
+    "系統選單最底下加「結束遊戲（上傳戰力）」：先上傳戰力再回首頁",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Fixed menu overlap: power bar and clock hide while a menu is open; menus stay on screen with a sticky close button and scrolling",
-    "Farm region, leaderboard, player name, zodiac and zodiac encouragement moved to the left menu; system menu slimmed down",
+    "Set your name once only: after that, entering the game, leaderboard and ending never pop the name setup again",
+    "Leaderboard keeps only the Upload Power button; power auto-uploads when you restart / enter the game",
+    "System menu bottom adds End Game (Upload Power): uploads power, then back to title",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.1/PIXEL_ODYSSEY_v164.apk",
-  "apkSize": 3889489
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.6.2/PIXEL_ODYSSEY_v165.apk",
+  "apkSize": 3893585
 }
