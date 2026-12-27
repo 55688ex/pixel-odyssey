@@ -1,17 +1,19 @@
 {
-  "versionCode": 174,
-  "versionName": "2.7.4",
-  "notes": "聖誕樹加倍到120款",
+  "versionCode": 175,
+  "versionName": "2.7.5",
+  "notes": "結算頁只跳一次＋敵人變弱經驗翻倍",
   "changelog": [
-    "聖誕樹60→120款，新增60種特別風格（雪橇、麋鹿、神龍、獨角獸、企鵝、城堡等），周邊燈串花圈禮物氛圍濃厚",
-    "圖鑑120卡、樹模式120種洗牌輪播，舊收集保留",
+    "修 SUPER IDOL FINALE 結算頁一直跳出來：普通→困難、困難→地獄每個難度轉換只跳一次，進新難度後不再重複，存檔記住",
+    "平衡：敵人實力調降（約玩家七八成、最高九成），困難/地獄更好推進",
+    "每回合經驗翻倍，隊伍等級與戰力成長加快",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Christmas trees doubled 60 to 120 with 60 new special styles (sleigh, reindeer, dragon, unicorn, penguin, castle and more), festive surroundings",
-    "Atlas 120 cards, tree mode rotates all 120, old collection kept",
+    "Fixed SUPER IDOL FINALE result screen popping up repeatedly: each difficulty transition (Normal to Hard, Hard to Hell) shows exactly once and is remembered in the save",
+    "Balance: enemy strength lowered (about 70-80% of player power, max 90%), Hard/Hell easier to push",
+    "Round EXP doubled so team level and power grow faster",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.4/PIXEL_ODYSSEY_v177.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.5/PIXEL_ODYSSEY_v178.apk",
   "apkSize": 3959377
 }
