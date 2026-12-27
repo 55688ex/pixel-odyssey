@@ -1,19 +1,17 @@
 {
-  "versionCode": 157,
-  "versionName": "2.5.7",
-  "notes": "玩家名字設定：名字＋#標籤，隨機生成",
+  "versionCode": 158,
+  "versionName": "2.5.8",
+  "notes": "武器列移左下角、選單互斥、生日月份星座",
   "changelog": [
-    "進遊戲先設定玩家名字（排行榜用）：15 字內中英文大小寫符號都可以，後面加 # 與 2–4 字標籤（預設 TW，如 Mika#TW）不會搞混；系統選單可改名，舊暱稱自動保留",
-    "隨機生成名字：台灣地名＋團體或歌手＋心情組合（五萬多種變化），# 後面標籤也隨機，不容易重複",
-    "排行榜前十名顯示戰力跟粉絲數，依戰力優先、粉絲次之排行",
+    "武器 0/5 移到左下角加成旁邊，選單一次只能開一個（開武器關加成、開加成關武器、頂部選單同理）",
+    "寫名字時可選生日月份（1–12 月），星座鼓勵依生日月份，存檔保留",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Set your player name on entry (for the leaderboard): up to 15 characters in Chinese/English/symbols, plus a 2–4 character #tag (default TW, e.g. Mika#TW); rename anytime in the system menu, old nicknames are kept",
-    "Random name generator: Taiwan place + group or singer + mood (50,000+ combinations) with a random #tag, so duplicates are unlikely",
-    "Leaderboard top 10 shows power and fans, ranked by power first and fans second",
+    "Weapons 0/5 moved to the bottom-left beside the bonus bar; only one menu opens at a time (weapons, bonus and top menus close each other)",
+    "Pick your birth month (1–12) when setting your name; zodiac encouragement follows it and it is saved",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.7/PIXEL_ODYSSEY_v160.apk",
-  "apkSize": 3885273
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.8/PIXEL_ODYSSEY_v161.apk",
+  "apkSize": 3889489
 }
