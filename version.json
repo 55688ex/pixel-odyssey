@@ -1,21 +1,19 @@
 {
-  "versionCode": 155,
-  "versionName": "2.5.5",
-  "notes": "玩家戰力排行榜＋每月賽季神秘獎勵＋敵隊戰力與推薦門檻",
+  "versionCode": 156,
+  "versionName": "2.5.6",
+  "notes": "敵人圖庫＋裝備特殊效果＋酸民史萊姆敵人",
   "changelog": [
-    "新增玩家戰力排行榜：系統選單「🏆 排行榜」顯示前十名可翻頁，金銀銅前三、自己名次標亮；戰力＝隊伍總攻＋總血＋裝備＋粉絲＋難度加成，排名戰力優先、粉絲次之",
-    "每月賽季：月初開始、月底結束並顯示倒數，賽季獎勵不公開「猜猜我是誰？」神秘剪影；遊戲結束重開輸入暱稱上傳戰力（雲端後台尚未接通，成績先存本機排隊上傳）",
-    "戰力是闖關用的、粉絲負責開演唱會：敵隊戰力即時顯示，四難度推薦戰力門檻（簡單800/普通1400/困難2800/地獄5500）；每回合得經驗自動升級，裝備戰力計入總戰力，武器庫顯示裝上增加多少戰力",
-    "區域限定掉落：裝備分北/中/南/東/離島限定，系統選單可選刷裝備區域先去哪區刷",
+    "新增敵人圖庫：圖鑑資料庫點敵人看它會掉什麼裝備、裝上加多少戰力、特殊效果；28 隻敵人一半是酸民史萊姆（酸民台南蔡衣伶、酸民台北蘇打酸、酸民總司令等，含設定與垃圾話）",
+    "裝備特殊效果真的生效：攻擊強化/防禦強化/補血/加速嗜血/暴擊/護盾/吸血/減速敵人，強度依稀有度；武器庫與敵人圖庫都看得到效果說明",
+    "右下角武器狀態「武器 0/5」起跳，撿到武器變 1/5，點開看五名角色的武器與效果",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New player power leaderboard: System menu '🏆 Leaderboard' shows the top 10 with paging, gold/silver/bronze top 3 and your rank highlighted; power = team ATK + HP + equipment + fans + difficulty bonus, ranked by power first, fans second",
-    "Monthly seasons run from the 1st to month end with a countdown; the season reward stays secret behind a 'Who's that slime?' silhouette; enter a nickname after an ending restart to submit your power (cloud backend not connected yet — scores save locally and queue for upload)",
-    "Power clears stages, fans unlock concerts: live enemy team power display and recommended thresholds (Easy 800 / Normal 1400 / Hard 2800 / Hell 5500); party gains EXP every round and auto-levels, equipment power counts toward total power, and the weapon vault previews how much power equipping adds",
-    "Region-locked drops: equipment is split across North/Central/South/East/Islands; pick a farming region in the system menu to hunt there first",
+    "New Enemy Atlas: tap an enemy in the Atlas Database to see its equipment drops, equip power and special effects; half of the 28 enemies are sour-hater slimes with personas and trash talk",
+    "Equipment special effects now really work in battle: Attack Up / Defense Up / Healing / Bloodlust Haste / Critical / Shield / Lifesteal / Slow, scaling with rarity; shown in the weapon vault and enemy atlas",
+    "Bottom-right weapon status starts at Weapons 0/5 and rises as you pick up weapons; tap to see all five slots and their effects",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.5/PIXEL_ODYSSEY_v158.apk",
-  "apkSize": 3872853
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.5.6/PIXEL_ODYSSEY_v159.apk",
+  "apkSize": 3878349
 }
