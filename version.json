@@ -1,19 +1,21 @@
 {
-  "versionCode": 177,
-  "versionName": "2.7.7",
-  "notes": "聖誕樹精緻華麗版＋敵人戰力依玩家趴數",
+  "versionCode": 178,
+  "versionName": "2.7.8",
+  "notes": "聖誕樹還原原造型＋樹模式全速＋粉絲成長保底",
   "changelog": [
-    "聖誕樹精緻華麗版：全解析度不再馬賽克，多層枝葉、緞帶燈串、光澤飾球、雪地反光、樹頂大星閃耀，120款全升級，掛機一樣精簡不吃資源",
-    "敵隊戰力＝我方全隊戰力×難度趴數（簡單80%/普通84%/困難87%/地獄90%），每一輪每一關都一樣，顯示戰力就是實際強度",
-    "敗率校準：簡單約10%、普通約30%、困難約40%、地獄約50%會輸重來，偶爾死掉是正常的",
+    "聖誕樹還原之前的造型（移除華麗版），保留全解析度不馬賽克",
+    "聖誕樹模式全速運轉不卡頓：背景遊戲與小遊戲完全暫停，只跑聖誕樹，掛機收益照算",
+    "加成卡選擇時間改成 7 秒",
+    "粉絲成長加快＋難度保底：小遊戲贏就加粉絲，到地獄粉絲達 2000，全部十個演唱會場地解鎖；粉絲存檔修復不再重置",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Luxury Christmas trees: full resolution, no more mosaic; layered branches, ribbon garlands, glossy ornaments, snow reflection and a shining top star across all 120 styles, still lean idle mode",
-    "Enemy team power = your total power x difficulty percent (Easy 80% / Normal 84% / Hard 87% / Hell 90%) every round and stage; displayed power is the real strength",
-    "Defeat rates calibrated to about Easy 10% / Normal 30% / Hard 40% / Hell 50%",
+    "Christmas trees restored to the original look (luxury layer removed), full resolution kept, no mosaic",
+    "Tree mode runs at full speed with no choppiness: background game and mini-games fully paused, only the tree runs, idle rewards still accrue",
+    "Bonus card pick window is now 7 seconds",
+    "Faster fan growth plus difficulty floors: winning mini-games grows fans, Hell reaches 2000 fans unlocking all ten concert venues; fan save fixed, no more resets",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.7/PIXEL_ODYSSEY_v180.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.8/PIXEL_ODYSSEY_v181.apk",
   "apkSize": 3956609
 }
