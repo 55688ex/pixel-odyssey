@@ -1,15 +1,15 @@
 {
-  "versionCode": 146,
-  "versionName": "2.4.6",
-  "notes": "新增演唱會場地圖鑑：台灣十場地明信片，點明信片進場演出",
+  "versionCode": 147,
+  "versionName": "2.4.7",
+  "notes": "場地門檻降低＋粉絲增長加速，更快解鎖大場地",
   "changelog": [
-    "新增演唱會場地圖鑑（圖鑑資料庫）：台灣十場地 Lv1–10 依粉絲數解鎖，卡片為實際場地圖縮圖、未解鎖灰階寫條件；點卡看明信片詳情（金框、郵票、郵戳、書法場地名、等級稀有度、地址/容量/解鎖粉絲、翻面偶像留言），點明信片直接進入巨星降臨演唱會該場地演出，未解鎖提示還差多少粉絲",
+    "場地解鎖門檻降低：Lv1–10 粉絲 0／100／200／350／500／700／900／1,200／1,600／2,000；粉絲增長加速：每回合 +5~15（依親密度與特訓）、小遊戲 +20~50、行程會議 +30~80、演唱會成功 +10%。場地圖鑑未解鎖顯示還差多少粉絲，手動開演冷卻 5 分鐘，自動會議觸發不變",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New Concert Venue Atlas (in the Atlas Database): ten Taiwan venues Lv1-10 unlocked by fans, cards show real venue art thumbnails with locked ones grayscale; tap a card for a postcard detail (gold frame, stamp, postmark, calligraphy name, level rarity, address/capacity/unlock fans, flip for an idol message), tap the postcard to enter the superstar concert at that venue, locked venues show how many fans are still needed",
+    "Lower venue unlock thresholds: Lv1-10 at 0/100/200/350/500/700/900/1,200/1,600/2,000 fans; faster fan growth: +5-15 per round (scaled by affinity and training), +20-50 per mini-game, +30-80 per schedule meeting, +10% for a successful concert. The venue atlas shows how many fans are still needed, manual concerts cool down for 5 minutes, automatic meetings unchanged",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.6/PIXEL_ODYSSEY_v149.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.4.7/PIXEL_ODYSSEY_v150.apk",
   "apkSize": 2534324
 }
