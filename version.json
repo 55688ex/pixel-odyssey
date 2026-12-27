@@ -1,17 +1,17 @@
 {
-  "versionCode": 173,
-  "versionName": "2.7.3",
-  "notes": "首頁不顯示聊天室；排行榜同名去重",
+  "versionCode": 174,
+  "versionName": "2.7.4",
+  "notes": "聖誕樹加倍到120款",
   "changelog": [
-    "首頁不顯示聊天室按鈕，進遊戲後才顯示左下角聊天",
-    "排行榜同名直接蓋掉保留最高戰力，不再出現兩筆",
+    "聖誕樹60→120款，新增60種特別風格（雪橇、麋鹿、神龍、獨角獸、企鵝、城堡等），周邊燈串花圈禮物氛圍濃厚",
+    "圖鑑120卡、樹模式120種洗牌輪播，舊收集保留",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Chat button hidden on title screen, shown after entering the game",
-    "Leaderboard dedupes same name, keeping highest power",
+    "Christmas trees doubled 60 to 120 with 60 new special styles (sleigh, reindeer, dragon, unicorn, penguin, castle and more), festive surroundings",
+    "Atlas 120 cards, tree mode rotates all 120, old collection kept",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.3/PIXEL_ODYSSEY_v176.apk",
-  "apkSize": 3951185
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.4/PIXEL_ODYSSEY_v177.apk",
+  "apkSize": 3959377
 }
