@@ -1,23 +1,23 @@
 {
-  "versionCode": 193,
-  "versionName": "2.9.3",
-  "notes": "背景季節天氣日夜：4季、5種天氣、早晨白天黃昏夜晚輪換；電視牆下沉底部精緻框雙大頭照垃圾話；迷你台灣圖標目前縣市；縣市隨機聖誕樹",
+  "versionCode": 194,
+  "versionName": "2.9.4",
+  "notes": "第一面重新排版不重疊看不到字；地面看板分區整理；地面改滾動地球拿掉概念圖史萊姆，原本聖誕樹放上地球",
   "changelog": [
-    "背景狀態大升級：季節4季（春櫻花瓣/夏螢光/秋落葉/冬雪花結霜）、天氣5種（晴天/多雲/下雨/雷雨閃電/下雪）、日夜4種（早晨日出/白天太陽/黃昏夕陽/夜晚月亮星星），自己輪換，右側小牌子顯示現在是哪一種",
-    "XYZ軸標籤不用顯示：球體畫面不再顯示軸標籤文字",
-    "迷你台灣圖回來了：移動中和到站都顯示，紅圈標示目前在哪個縣市",
-    "電視牆移到最下層獨立顯示：不用LED燈太閃，改一般精緻金色框框，上層圖完整；下沉電視牆左右兩個大頭照講垃圾話，左下角我自己、右下角敵人",
-    "聖誕樹隨機出現在縣市：每個縣市隨機一棵精緻圖鑑聖誕樹融入背景",
+    "第一面重新排版：字跟面板不再重疊，左欄聊天/武器/加成、中央電視牆、右下金幣達成面板分區排好，每個都不卡、字都看得到",
+    "地面很多看板卡住看不到字一併整理：電視牆/三選一加成卡/金幣達成面板/武器掉落提示分開不互壓，時鐘電量移右上角不再壓住三選一卡",
+    "頂欄狀態字縮短不截斷，季節天氣牌子避開羅盤，迷你台灣圖標籤完整，移動中標籤不擋角色",
+    "地面改滾動的地球：海洋大陸雲層逆向滾動，概念圖那隻史萊姆拿掉，那不是要的背景",
+    "原本的聖誕樹放上地球中央",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Background states: 4 seasons (spring petals / summer fireflies / autumn leaves / winter snow & frost), 5 weathers (sunny / cloudy / rain / thunderstorm / snow), 4 dayparts (morning sunrise / day / dusk sunset / night moon & stars), rotating automatically with a status chip",
-    "No XYZ axis labels shown on the ball-world screen",
-    "Mini Taiwan map is back during travel and on arrival, red ring marking your current county",
-    "TV wall moved to the bottom as its own strip: no flashing LED lights, plain exquisite gold frame, upper picture complete; two big-head portraits trash-talk, own party bottom-left, enemy bottom-right",
-    "A Christmas tree randomly appears in each county, blended into the backdrop",
+    "First screen relayout: text and panels no longer overlap — left column (chat/weapons/bonus), center TV wall and bottom-right gold goal panel each have their own zone, nothing stuck, all text visible",
+    "Ground billboards un-stuck: TV wall / bonus 3-pick / gold goal / weapon toast separated; clock & battery moved to top-right so they never cover the bonus cards",
+    "Top status text shortened without clipping; season chip clears the compass; mini Taiwan map label fits; travel label no longer blocks characters",
+    "Ground is now a rolling Earth: ocean, continents and clouds scroll in reverse; the concept-picture slime is removed",
+    "The original Christmas tree stands on the Earth",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.3/PIXEL_ODYSSEY_v196.apk",
-  "apkSize": 4096159
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.4/PIXEL_ODYSSEY_v197.apk",
+  "apkSize": 4005935
 }
