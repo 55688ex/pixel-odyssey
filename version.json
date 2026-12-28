@@ -1,21 +1,21 @@
 {
-  "versionCode": 190,
-  "versionName": "2.9.0",
-  "notes": "SR+全員無雙各10招，多餘裝備賣錢/熔煉造高階裝備，卡池可升級，重複卡熔煉濃練出高階卡",
+  "versionCode": 191,
+  "versionName": "2.9.1",
+  "notes": "三選一加成卡濃縮到廣告看板上，被選中的卡發金光；蟲群分普通5隻/大10隻/超級20隻，整群打完才結束戰鬥換場景",
   "changelog": [
-    "其他SR+成員也學會無雙：每位各有自己的10個斬擊招數各種砍，圖鑑詳情列出無雙10招",
-    "裝備太多賣錢：武器庫一鍵賣多餘裝備換金幣，庫存太多自動賣；裝備熔煉系統：熔多餘裝備得素材，熔3件以上保證造出更高一階、更有價值的裝備",
-    "抽卡卡池可以提升等級：Lv1到10用金幣升級，等級越高高稀有機率越高",
-    "卡片熔煉系統：抽到重複卡自動熔煉濃練提升（等級+1、濃練+1戰力上升），有機會熔出更高階的卡，濃練每5點保證出高階卡，創造更有價值的角色",
+    "三選一加成卡濃縮到廣告看板上面：不再全螢幕遮住戰鬥，三張卡直接在看板上點選，戰鬥畫面照常可見",
+    "被選擇的加成卡會出現金光：金色放射光芒＋旋轉光線＋閃爍星光＋金框脈動",
+    "蟲群模式分三種：普通蜂群5隻、大蜂群10隻、超級蜂群20隻，一次仍只有一種昆蟲",
+    "整群打完才結束戰鬥、再跳下一個場景（5/10/20同理）：替補也打完才算勝利，背景與小遊戲等打完才換，標籤顯示剩餘隻數",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Every SR+ member learns musou with their own 10 slash moves; listed in the character atlas",
-    "Sell excess equipment for gold in one tap (auto-sell when inventory is huge); equipment smelting melts excess into materials and forging 3+ guarantees a higher-tier, more valuable weapon",
-    "Gacha pool can level up Lv1-10 with gold for better high-rarity rates",
-    "Card smelting: duplicate cards auto-smelt to refine and level up, with a chance to produce a higher-tier card (guaranteed every 5 refine)",
+    "Bonus 3-pick condensed onto the ad billboard: tap the three cards right on the board while the battle stays visible",
+    "The chosen bonus card bursts with golden light: golden rays, rotating beams, sparkles and a pulsing gold frame",
+    "Insect swarm tiers: Normal 5, Big 10, Super 20 — still one species at a time",
+    "The battle ends and the next scene starts only after the whole swarm (5/10/20, reserves included) is defeated; backdrop and mini-games wait, label shows remaining count",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.0/PIXEL_ODYSSEY_v193.apk",
-  "apkSize": 3993432
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.1/PIXEL_ODYSSEY_v194.apk",
+  "apkSize": 4000200
 }
