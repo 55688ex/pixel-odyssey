@@ -1,19 +1,19 @@
 {
-  "versionCode": 179,
-  "versionName": "2.7.9",
-  "notes": "新小遊戲堆金幣史萊姆（32款）",
+  "versionCode": 180,
+  "versionName": "2.8.0",
+  "notes": "新小遊戲史萊姆賽跑（33款）",
   "changelog": [
-    "新小遊戲「堆金幣史萊姆」25 秒：像素推幣機上方 3x3 拉霸全是不同顏色的史萊姆，平台上滿滿金色史萊姆幣非常Q彈，慢慢被推下台掉下來就收集換錢",
-    "三連線中央寶箱打開噴金色史萊姆，濃聖誕氣息，預設全自動，也可切手動點左邊或右邊投幣，贏了加粉絲",
-    "小遊戲共 32 款",
+    "新小遊戲「史萊姆賽跑」20 秒：五隻偶像史萊姆聖誕盃賽跑，看誰先衝到終點奪冠",
+    "賽道道具：拐杖糖加速、禮物盒拚運氣、雪球滑倒、蛋糕補體力、跳紅白欄架，濃聖誕氣息，預設全自動，也可切手動連點應援救最後一名，贏了加粉絲",
+    "小遊戲共 33 款",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New 25-second mini-game Golden Slime Coin Pusher: a pixel coin-pusher cabinet with a 3x3 slot window full of different-colored slimes, and a platform packed with very bouncy golden slime coins that slowly get pushed off and collected",
-    "Three in a row opens the center treasure chest in a shower of golden slimes; thick Christmas mood, auto by default, manual tap left/right to drop coins, winning grows fans",
-    "32 mini-games in total",
+    "New 20-second mini-game Slime Christmas Cup Race: the five idol slimes race to the finish line for the crown",
+    "Track items: candy cane boosts, gift box gambles, snowball slips, cake stamina refills and red-white hurdles; thick Christmas mood, auto by default, manual tap-to-cheer rescues last place, winning grows fans",
+    "33 mini-games in total",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.7.9/PIXEL_ODYSSEY_v182.apk",
-  "apkSize": 3964945
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.0/PIXEL_ODYSSEY_v183.apk",
+  "apkSize": 3938984
 }
