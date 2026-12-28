@@ -1,23 +1,21 @@
 {
-  "versionCode": 194,
-  "versionName": "2.9.4",
-  "notes": "第一面重新排版不重疊看不到字；地面看板分區整理；地面改滾動地球拿掉概念圖史萊姆，原本聖誕樹放上地球",
+  "versionCode": 195,
+  "versionName": "2.9.5",
+  "notes": "季節提示移到金幣達成率上面、廣告牆微移；地球自然平一點；聖誕樹不發光；探照燈雲太陽拿掉",
   "changelog": [
-    "第一面重新排版：字跟面板不再重疊，左欄聊天/武器/加成、中央電視牆、右下金幣達成面板分區排好，每個都不卡、字都看得到",
-    "地面很多看板卡住看不到字一併整理：電視牆/三選一加成卡/金幣達成面板/武器掉落提示分開不互壓，時鐘電量移右上角不再壓住三選一卡",
-    "頂欄狀態字縮短不截斷，季節天氣牌子避開羅盤，迷你台灣圖標籤完整，移動中標籤不擋角色",
-    "地面改滾動的地球：海洋大陸雲層逆向滾動，概念圖那隻史萊姆拿掉，那不是要的背景",
-    "原本的聖誕樹放上地球中央",
+    "冬季・晴天・早晨提示移到右下角金幣達成率上面排上去，廣告牆稍微移動一點點讓出位置",
+    "地球太誇張改自然一點：地再平一點假裝有移動，一點點弧度就行，色調調自然、滾動放慢",
+    "聖誕樹不要放光輝，就一棵樹原本設計不要發光，才融得下去",
+    "探照燈跟雲看起來假先不用放，太陽也很假不用放，只放打鬥畫面",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "First screen relayout: text and panels no longer overlap — left column (chat/weapons/bonus), center TV wall and bottom-right gold goal panel each have their own zone, nothing stuck, all text visible",
-    "Ground billboards un-stuck: TV wall / bonus 3-pick / gold goal / weapon toast separated; clock & battery moved to top-right so they never cover the bonus cards",
-    "Top status text shortened without clipping; season chip clears the compass; mini Taiwan map label fits; travel label no longer blocks characters",
-    "Ground is now a rolling Earth: ocean, continents and clouds scroll in reverse; the concept-picture slime is removed",
-    "The original Christmas tree stands on the Earth",
+    "Season/weather/daypart chip stacked above the bottom-right gold goal panel; ad wall shifted a little",
+    "Earth toned down and flatter with just a slight arc, natural colors, slower fake movement",
+    "Christmas tree without glow — plain original design so it blends in",
+    "Searchlights, clouds and sun removed (looked fake); battle scene only",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.4/PIXEL_ODYSSEY_v197.apk",
-  "apkSize": 4005935
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.5/PIXEL_ODYSSEY_v198.apk",
+  "apkSize": 4008559
 }
