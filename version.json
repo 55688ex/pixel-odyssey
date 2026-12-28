@@ -1,21 +1,23 @@
 {
-  "versionCode": 191,
-  "versionName": "2.9.1",
-  "notes": "三選一加成卡濃縮到廣告看板上，被選中的卡發金光；蟲群分普通5隻/大10隻/超級20隻，整群打完才結束戰鬥換場景",
+  "versionCode": 192,
+  "versionName": "2.9.2",
+  "notes": "球體戰鬥畫面慢慢實裝：移動到另外縣市球體版20秒、到地點原本城市圖20秒，地面五層逆向滾動、八軸走位、隕石撞擊整顆球晃",
   "changelog": [
-    "三選一加成卡濃縮到廣告看板上面：不再全螢幕遮住戰鬥，三張卡直接在看板上點選，戰鬥畫面照常可見",
-    "被選擇的加成卡會出現金光：金色放射光芒＋旋轉光線＋閃爍星光＋金框脈動",
-    "蟲群模式分三種：普通蜂群5隻、大蜂群10隻、超級蜂群20隻，一次仍只有一種昆蟲",
-    "整群打完才結束戰鬥、再跳下一個場景（5/10/20同理）：替補也打完才算勝利，背景與小遊戲等打完才換，標籤顯示剩餘隻數",
+    "球體戰鬥畫面開始實裝（展示版v4方向）：概念圖底圖拆層，中央聖誕樹、跳起粉紅史萊姆紫色波動拳就是圖本身，史萊姆不用另外疊",
+    "地面是大球逆向滾動、只顯示最上層，地面五層：雪地/淺草/深草苔蘚/泥土/岩石礦晶，各層不同速度捲動",
+    "XY八軸移動（上下左右＋四斜角）景深近大遠小，右上八方羅盤顯示方向",
+    "敵人四面八方衝過來；Z軸隕石/彗星/飛彈/巨石落下，打到整顆球連畫面一起晃",
+    "原本城市圖可用：移動到另外縣市時套用球體版20秒，到地點才放原本城市圖20秒（倍速等比縮放）",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Bonus 3-pick condensed onto the ad billboard: tap the three cards right on the board while the battle stays visible",
-    "The chosen bonus card bursts with golden light: golden rays, rotating beams, sparkles and a pulsing gold frame",
-    "Insect swarm tiers: Normal 5, Big 10, Super 20 — still one species at a time",
-    "The battle ends and the next scene starts only after the whole swarm (5/10/20, reserves included) is defeated; backdrop and mini-games wait, label shows remaining count",
+    "Ball-world battle screen begins (showcase v4 direction): concept picture split into layers, central tree and jumping pink slime with purple wave are the picture itself, no extra slime overlay",
+    "The ground is a big ball rolling in reverse, top layer only, with 5 ground layers: snow / light grass / dark moss / soil / rock crystal, each scrolling at its own speed",
+    "XY 8-axis movement (cardinal + diagonal) with depth near-big far-small and an 8-way compass",
+    "Enemies charge from all directions; Z-axis meteors/comets/missiles/boulders shake the whole ball on impact",
+    "Original city images stay: travelling to another county uses the ball world for 20s, then the original city image shows for 20s on arrival (scales with speed)",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.1/PIXEL_ODYSSEY_v194.apk",
-  "apkSize": 4000200
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.2/PIXEL_ODYSSEY_v195.apk",
+  "apkSize": 4098674
 }
