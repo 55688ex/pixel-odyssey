@@ -1,19 +1,19 @@
 {
-  "versionCode": 180,
-  "versionName": "2.8.0",
-  "notes": "新小遊戲史萊姆賽跑（33款）",
+  "versionCode": 181,
+  "versionName": "2.8.1",
+  "notes": "堆金幣拉霸史萊姆大一倍、小遊戲聖誕樹換圖鑑版、賽馬誇張揚塵煙霧",
   "changelog": [
-    "新小遊戲「史萊姆賽跑」20 秒：五隻偶像史萊姆聖誕盃賽跑，看誰先衝到終點奪冠",
-    "賽道道具：拐杖糖加速、禮物盒拚運氣、雪球滑倒、蛋糕補體力、跳紅白欄架，濃聖誕氣息，預設全自動，也可切手動連點應援救最後一名，贏了加粉絲",
-    "小遊戲共 33 款",
+    "堆金幣拉霸 3x3 史萊姆再大一倍，版面放大不重疊不裁切",
+    "小遊戲裡的聖誕樹換成聖誕樹圖鑑的樹，畫面更好看，不擋玩法",
+    "賽馬史萊姆跑步有很誇張的揚塵煙霧特效，加速時更大團",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New 20-second mini-game Slime Christmas Cup Race: the five idol slimes race to the finish line for the crown",
-    "Track items: candy cane boosts, gift box gambles, snowball slips, cake stamina refills and red-white hurdles; thick Christmas mood, auto by default, manual tap-to-cheer rescues last place, winning grows fans",
-    "33 mini-games in total",
+    "Coin pusher 3x3 slot slimes are now twice as big, layout enlarged with no overlap or clipping",
+    "Mini-game Christmas trees now use the tree-atlas trees for a prettier scene, never blocking gameplay",
+    "Slime racers kick up exaggerated dust smoke while running, even bigger when boosting",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.0/PIXEL_ODYSSEY_v183.apk",
-  "apkSize": 3938984
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.1/PIXEL_ODYSSEY_v184.apk",
+  "apkSize": 3976052
 }
