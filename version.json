@@ -1,17 +1,17 @@
 {
-  "versionCode": 196,
-  "versionName": "2.9.6",
-  "notes": "畫面整理拿掉光柱探照燈；新手流程先做，第一次進遊戲先看目標怎麼玩",
+  "versionCode": 197,
+  "versionName": "2.9.7",
+  "notes": "緊急修抽卡一直抽不會停：不再自動連抽，抽完停下，要按按鈕才再抽，錢不足停",
   "changelog": [
-    "畫面整理：勝利演唱會光柱、舞台光柱、燈塔光束、標題探照燈、聖誕樹光錐、縣市 LED 燈串全部拿掉，畫面乾淨只打鬥",
-    "新手流程先做：第一次按開始遊戲先跳新手目標卡，知道目標（巡迴台灣開演唱會）與怎麼玩，按知道了開始玩，只顯示一次",
+    "緊急修抽卡一直抽不會停、錢快沒了：拿掉金幣達標自動十連連鎖，不再自動抽卡",
+    "抽卡抽完停在結果畫面，要玩家按單抽/十連抽/再次召喚才再抽；金幣不足直接停、不扣錢",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Screen cleanup: victory light pillars, stage light columns, lighthouse beam, title spotlights, tree spotlight cone and county LED strings removed — clean battle only",
-    "New-player flow first: first Start shows a goal card (tour Taiwan, hold concerts) and how to play; shown once",
+    "Emergency gacha fix: removed the auto-ten chain on gold goal — gacha never auto-pulls anymore",
+    "Pulls stop at the result screen; press 1x/10x/Again to pull more. Insufficient gold stops with no charge",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.6/PIXEL_ODYSSEY_v199.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.7/PIXEL_ODYSSEY_v200.apk",
   "apkSize": 4012655
 }
