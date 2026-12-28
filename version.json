@@ -1,17 +1,17 @@
 {
-  "versionCode": 197,
-  "versionName": "2.9.7",
-  "notes": "緊急修抽卡一直抽不會停：不再自動連抽，抽完停下，要按按鈕才再抽，錢不足停",
+  "versionCode": 198,
+  "versionName": "2.9.8",
+  "notes": "緊急修上列選單全部打不開，聖誕樹 LED 燈恢復亮閃旋轉",
   "changelog": [
-    "緊急修抽卡一直抽不會停、錢快沒了：拿掉金幣達標自動十連連鎖，不再自動抽卡",
-    "抽卡抽完停在結果畫面，要玩家按單抽/十連抽/再次召喚才再抽；金幣不足直接停、不扣錢",
+    "緊急修上列選單全部打不開（選單/聖誕樹/迷你遊戲/偶像/系統）：下拉面板被選單列裁掉、三選一畫布擋住點擊，現在隨時可點開，暫停時也一樣",
+    "聖誕樹恢復閃閃發光會旋轉：LED 燈亮、閃爍、旋轉星光，樹頂星脈動，但光輝不噴出來",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Emergency gacha fix: removed the auto-ten chain on gold goal — gacha never auto-pulls anymore",
-    "Pulls stop at the result screen; press 1x/10x/Again to pull more. Insufficient gold stops with no charge",
+    "Emergency menu fix: top-row menus (Menu/Tree/Mini-games/Idol/System) were clipped by the menu bar and blocked by the bonus-pick canvas; they open anytime now, even while paused",
+    "Christmas tree sparkles again: bright twinkling LED lights, rotating sparkles and a pulsing top star, with no halo spraying out",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.7/PIXEL_ODYSSEY_v200.apk",
-  "apkSize": 4012655
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.8/PIXEL_ODYSSEY_v201.apk",
+  "apkSize": 4005935
 }
