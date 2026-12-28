@@ -1,19 +1,21 @@
 {
-  "versionCode": 181,
-  "versionName": "2.8.1",
-  "notes": "堆金幣拉霸史萊姆大一倍、小遊戲聖誕樹換圖鑑版、賽馬誇張揚塵煙霧",
+  "versionCode": 182,
+  "versionName": "2.8.2",
+  "notes": "堆金幣自動快速丟金幣史萊姆、掉幣觸發拉霸轉動、小遊戲聖誕樹縮小柔邊融入",
   "changelog": [
-    "堆金幣拉霸 3x3 史萊姆再大一倍，版面放大不重疊不裁切",
-    "小遊戲裡的聖誕樹換成聖誕樹圖鑑的樹，畫面更好看，不擋玩法",
-    "賽馬史萊姆跑步有很誇張的揚塵煙霧特效，加速時更大團",
+    "堆金幣自動丟金幣史萊姆越快越好：260ms 左右孔輪流拋出 Q 彈金色史萊姆幣，推板更快",
+    "金幣史萊姆掉下台時，3x3 拉霸轉盤自己轉動，掉幣排隊接著轉",
+    "堆金幣兩側聖誕樹縮小融入畫面，柔光壁龕＋雪堆不突兀",
+    "全部小遊戲兩側聖誕樹比照縮小柔邊，光暈邊緣不再生硬卡頓",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Coin pusher 3x3 slot slimes are now twice as big, layout enlarged with no overlap or clipping",
-    "Mini-game Christmas trees now use the tree-atlas trees for a prettier scene, never blocking gameplay",
-    "Slime racers kick up exaggerated dust smoke while running, even bigger when boosting",
+    "Coin pusher auto-throws golden slime coins as fast as possible: every 260ms from alternating holes, faster pusher",
+    "When a golden slime coin falls off, the 3x3 slot spins by itself; falls queue the next spin",
+    "Coin pusher side Christmas trees are smaller and blended into the scene with a soft alcove glow",
+    "Side Christmas trees in all mini-games are smaller with soft feathered edges, no harsh glow",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.1/PIXEL_ODYSSEY_v184.apk",
-  "apkSize": 3976052
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.2/PIXEL_ODYSSEY_v185.apk",
+  "apkSize": 3980148
 }
