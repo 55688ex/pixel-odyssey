@@ -1,21 +1,21 @@
 {
-  "versionCode": 185,
-  "versionName": "2.8.5",
-  "notes": "154隻重新分配四職業，上場黃金三角補坦輸出，補師會補血",
+  "versionCode": 186,
+  "versionName": "2.8.6",
+  "notes": "僵屍酸民屍潮圍攻，咬人中毒噴史萊姆汁，精英怪拿刀拿槍",
   "changelog": [
-    "全部154隻重新分配職業：💚補師40／🔮法師35／🛡️坦克戰士43／🔫遠程拿槍36",
-    "上場黃金三角：一定要有補師＋坦克＋輸出，不可全法師或全牧師",
-    "補師戰鬥中會補血，坦克戰士扛傷嘲諷",
-    "角色圖鑑顯示職業，可依職業篩選",
+    "敵人全部變僵屍酸民史萊姆：從簡單就咬人、一直往前衝不站原地，武器是嘴巴和手",
+    "屍潮圍攻：每場16–20隻一直湧入補上，殺不完的感覺，精英怪才拿刀拿槍",
+    "被咬噴粉色史萊姆汁＋痛痛表情，可能中毒持續扣血或驚嚇，補師補血很重要",
+    "屍潮總戰力依難度趴數校準，偶爾會輸重來",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "All 154 characters reassigned to four jobs: Healer 40 / Mage 35 / Tank Warrior 43 / Gunner 36",
-    "Golden triangle field team: healer + tank + DPS required, never all mages or all healers",
-    "Healers heal allies in battle; tank warriors taunt and soak damage",
-    "Character atlas shows jobs with job filter",
+    "All enemies are now zombie acid-fan slimes: they charge in and bite from Easy, weapons are mouths and hands",
+    "Zombie horde siege: 16-20 per battle keep pouring in, only elites carry knives and guns",
+    "Bites spray pink slime juice with a pain face, may poison or scare your slimes; healers matter",
+    "Horde power calibrated by difficulty percent, occasional losses",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.5/PIXEL_ODYSSEY_v188.apk",
-  "apkSize": 3977048
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.6/PIXEL_ODYSSEY_v189.apk",
+  "apkSize": 3983816
 }
