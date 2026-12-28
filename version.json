@@ -1,19 +1,21 @@
 {
-  "versionCode": 184,
-  "versionName": "2.8.4",
-  "notes": "堆金幣桌子再小五分之一，金幣史萊姆更容易掉下去收集",
+  "versionCode": 185,
+  "versionName": "2.8.5",
+  "notes": "154隻重新分配四職業，上場黃金三角補坦輸出，補師會補血",
   "changelog": [
-    "堆金幣桌子再小五分之一，金幣好掉下去",
-    "平台縮小後金色史萊姆幣更快被推到前緣收集",
-    "賽馬與堆金幣新增垃圾話",
+    "全部154隻重新分配職業：💚補師40／🔮法師35／🛡️坦克戰士43／🔫遠程拿槍36",
+    "上場黃金三角：一定要有補師＋坦克＋輸出，不可全法師或全牧師",
+    "補師戰鬥中會補血，坦克戰士扛傷嘲諷",
+    "角色圖鑑顯示職業，可依職業篩選",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Coin pusher table is one-fifth smaller so coins fall off more easily",
-    "Golden slime coins reach the front edge and get collected faster",
-    "New trash talk in the slime race and coin pusher",
+    "All 154 characters reassigned to four jobs: Healer 40 / Mage 35 / Tank Warrior 43 / Gunner 36",
+    "Golden triangle field team: healer + tank + DPS required, never all mages or all healers",
+    "Healers heal allies in battle; tank warriors taunt and soak damage",
+    "Character atlas shows jobs with job filter",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.4/PIXEL_ODYSSEY_v187.apk",
-  "apkSize": 3972852
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.5/PIXEL_ODYSSEY_v188.apk",
+  "apkSize": 3977048
 }
