@@ -1,21 +1,19 @@
 {
-  "versionCode": 183,
-  "versionName": "2.8.3",
-  "notes": "按暫停全部停住：主遊戲/小遊戲/計時器/動畫/廣告牆全凍結，按繼續才開始動",
+  "versionCode": 184,
+  "versionName": "2.8.4",
+  "notes": "堆金幣桌子再小五分之一，金幣史萊姆更容易掉下去收集",
   "changelog": [
-    "按暫停所有遊戲停住，直到按繼續才開始動",
-    "主遊戲畫面、時鐘、廣告牆倒數全部凍結，廣告牆不再自己淡出",
-    "小遊戲、加成卡選卡倒數、結局演唱會、抽卡、聖誕樹模式、BGM 一起停",
-    "繼續時所有倒數接著跑，不會跳過或逾時",
+    "堆金幣桌子再小五分之一，金幣好掉下去",
+    "平台縮小後金色史萊姆幣更快被推到前緣收集",
+    "賽馬與堆金幣新增垃圾話",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Pause freezes everything until you resume",
-    "Main screen, clock and ad billboard countdown all freeze; the billboard no longer fades out by itself",
-    "Mini-games, bonus-card pick countdown, ending concert, gacha, tree mode and BGM all stop too",
-    "On resume every countdown continues where it left off",
+    "Coin pusher table is one-fifth smaller so coins fall off more easily",
+    "Golden slime coins reach the front edge and get collected faster",
+    "New trash talk in the slime race and coin pusher",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.3/PIXEL_ODYSSEY_v186.apk",
-  "apkSize": 3977452
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.4/PIXEL_ODYSSEY_v187.apk",
+  "apkSize": 3972852
 }
