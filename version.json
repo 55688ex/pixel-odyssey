@@ -1,19 +1,19 @@
 {
-  "versionCode": 187,
-  "versionName": "2.8.7",
-  "notes": "僵屍迷你短手，每一隻往前跳咬我方史萊姆",
+  "versionCode": 188,
+  "versionName": "2.8.8",
+  "notes": "戰鬥畫面增加15秒，僵屍像賽馬衝到偶像面前瘋狂咬，偶像瘋狂反抗",
   "changelog": [
-    "僵屍的手改迷你短小：小短手＋小圓手掌＋迷你手指",
-    "每一隻僵屍往前跳去咬我方史萊姆，這是牠們的攻擊方式，跳躍時嘴巴張更大",
-    "場上與背景屍潮錯開節奏整群一直撲咬",
+    "戰鬥畫面增加15秒：0.5倍速戰鬥場景停留25秒→40秒，看打鬥看久一點",
+    "僵屍像賽馬一樣往前衝，衝到偶像史萊姆面前近身瘋狂咬，揚塵速度線全開",
+    "偶像史萊姆瘋狂反抗：反撲搖晃怒臉，兩邊真的在打鬥，不再原地站著",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Zombie hands are now mini and stubby with tiny fingers",
-    "Every zombie jump-bites toward your slimes as its attack, jaws wide mid-leap",
-    "Field and background horde pounce in staggered rhythm",
+    "Battle screen +15s: scene dwell 25s to 40s at 0.5x",
+    "Zombies charge like racehorses right up to the idol slimes and bite frantically, dust and speed lines flying",
+    "Idol slimes fight back hard with counter-lunges; nobody stands still",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.7/PIXEL_ODYSSEY_v190.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.8/PIXEL_ODYSSEY_v191.apk",
   "apkSize": 3981144
 }
