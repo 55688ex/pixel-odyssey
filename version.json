@@ -1,21 +1,19 @@
 {
-  "versionCode": 186,
-  "versionName": "2.8.6",
-  "notes": "僵屍酸民屍潮圍攻，咬人中毒噴史萊姆汁，精英怪拿刀拿槍",
+  "versionCode": 187,
+  "versionName": "2.8.7",
+  "notes": "僵屍迷你短手，每一隻往前跳咬我方史萊姆",
   "changelog": [
-    "敵人全部變僵屍酸民史萊姆：從簡單就咬人、一直往前衝不站原地，武器是嘴巴和手",
-    "屍潮圍攻：每場16–20隻一直湧入補上，殺不完的感覺，精英怪才拿刀拿槍",
-    "被咬噴粉色史萊姆汁＋痛痛表情，可能中毒持續扣血或驚嚇，補師補血很重要",
-    "屍潮總戰力依難度趴數校準，偶爾會輸重來",
+    "僵屍的手改迷你短小：小短手＋小圓手掌＋迷你手指",
+    "每一隻僵屍往前跳去咬我方史萊姆，這是牠們的攻擊方式，跳躍時嘴巴張更大",
+    "場上與背景屍潮錯開節奏整群一直撲咬",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "All enemies are now zombie acid-fan slimes: they charge in and bite from Easy, weapons are mouths and hands",
-    "Zombie horde siege: 16-20 per battle keep pouring in, only elites carry knives and guns",
-    "Bites spray pink slime juice with a pain face, may poison or scare your slimes; healers matter",
-    "Horde power calibrated by difficulty percent, occasional losses",
+    "Zombie hands are now mini and stubby with tiny fingers",
+    "Every zombie jump-bites toward your slimes as its attack, jaws wide mid-leap",
+    "Field and background horde pounce in staggered rhythm",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.6/PIXEL_ODYSSEY_v189.apk",
-  "apkSize": 3983816
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.7/PIXEL_ODYSSEY_v190.apk",
+  "apkSize": 3981144
 }
