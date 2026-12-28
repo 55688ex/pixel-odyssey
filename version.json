@@ -1,21 +1,17 @@
 {
-  "versionCode": 195,
-  "versionName": "2.9.5",
-  "notes": "季節提示移到金幣達成率上面、廣告牆微移；地球自然平一點；聖誕樹不發光；探照燈雲太陽拿掉",
+  "versionCode": 196,
+  "versionName": "2.9.6",
+  "notes": "畫面整理拿掉光柱探照燈；新手流程先做，第一次進遊戲先看目標怎麼玩",
   "changelog": [
-    "冬季・晴天・早晨提示移到右下角金幣達成率上面排上去，廣告牆稍微移動一點點讓出位置",
-    "地球太誇張改自然一點：地再平一點假裝有移動，一點點弧度就行，色調調自然、滾動放慢",
-    "聖誕樹不要放光輝，就一棵樹原本設計不要發光，才融得下去",
-    "探照燈跟雲看起來假先不用放，太陽也很假不用放，只放打鬥畫面",
+    "畫面整理：勝利演唱會光柱、舞台光柱、燈塔光束、標題探照燈、聖誕樹光錐、縣市 LED 燈串全部拿掉，畫面乾淨只打鬥",
+    "新手流程先做：第一次按開始遊戲先跳新手目標卡，知道目標（巡迴台灣開演唱會）與怎麼玩，按知道了開始玩，只顯示一次",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Season/weather/daypart chip stacked above the bottom-right gold goal panel; ad wall shifted a little",
-    "Earth toned down and flatter with just a slight arc, natural colors, slower fake movement",
-    "Christmas tree without glow — plain original design so it blends in",
-    "Searchlights, clouds and sun removed (looked fake); battle scene only",
+    "Screen cleanup: victory light pillars, stage light columns, lighthouse beam, title spotlights, tree spotlight cone and county LED strings removed — clean battle only",
+    "New-player flow first: first Start shows a goal card (tour Taiwan, hold concerts) and how to play; shown once",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.5/PIXEL_ODYSSEY_v198.apk",
-  "apkSize": 4008559
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.6/PIXEL_ODYSSEY_v199.apk",
+  "apkSize": 4012655
 }
