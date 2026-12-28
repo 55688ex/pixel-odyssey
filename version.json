@@ -1,21 +1,21 @@
 {
-  "versionCode": 182,
-  "versionName": "2.8.2",
-  "notes": "堆金幣自動快速丟金幣史萊姆、掉幣觸發拉霸轉動、小遊戲聖誕樹縮小柔邊融入",
+  "versionCode": 183,
+  "versionName": "2.8.3",
+  "notes": "按暫停全部停住：主遊戲/小遊戲/計時器/動畫/廣告牆全凍結，按繼續才開始動",
   "changelog": [
-    "堆金幣自動丟金幣史萊姆越快越好：260ms 左右孔輪流拋出 Q 彈金色史萊姆幣，推板更快",
-    "金幣史萊姆掉下台時，3x3 拉霸轉盤自己轉動，掉幣排隊接著轉",
-    "堆金幣兩側聖誕樹縮小融入畫面，柔光壁龕＋雪堆不突兀",
-    "全部小遊戲兩側聖誕樹比照縮小柔邊，光暈邊緣不再生硬卡頓",
+    "按暫停所有遊戲停住，直到按繼續才開始動",
+    "主遊戲畫面、時鐘、廣告牆倒數全部凍結，廣告牆不再自己淡出",
+    "小遊戲、加成卡選卡倒數、結局演唱會、抽卡、聖誕樹模式、BGM 一起停",
+    "繼續時所有倒數接著跑，不會跳過或逾時",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Coin pusher auto-throws golden slime coins as fast as possible: every 260ms from alternating holes, faster pusher",
-    "When a golden slime coin falls off, the 3x3 slot spins by itself; falls queue the next spin",
-    "Coin pusher side Christmas trees are smaller and blended into the scene with a soft alcove glow",
-    "Side Christmas trees in all mini-games are smaller with soft feathered edges, no harsh glow",
+    "Pause freezes everything until you resume",
+    "Main screen, clock and ad billboard countdown all freeze; the billboard no longer fades out by itself",
+    "Mini-games, bonus-card pick countdown, ending concert, gacha, tree mode and BGM all stop too",
+    "On resume every countdown continues where it left off",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.2/PIXEL_ODYSSEY_v185.apk",
-  "apkSize": 3980148
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.8.3/PIXEL_ODYSSEY_v186.apk",
+  "apkSize": 3977452
 }
