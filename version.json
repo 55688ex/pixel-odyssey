@@ -1,21 +1,23 @@
 {
-  "versionCode": 208,
-  "versionName": "2.10.8",
-  "notes": "修復 v210 安裝失敗重新打包，設計者機甲兩邊移動、Z軸上下、左右跳躍，圖鑑圖片循環播放",
+  "versionCode": 209,
+  "versionName": "2.10.9",
+  "notes": "廣告牆10秒出現一次每次3.5秒、加成移左下角、設計者動畫加5秒、怪少一半、戰力進廣告牆",
   "changelog": [
-    "修復 v210 安裝失敗：改回正確打包方式重新打包（遊戲內容同 v210），可正常覆蓋安裝並保留存檔",
-    "設計者機甲不再只朝一個方向：右移→右跳→左移（翻面）→左跳→Z軸上（往前變大）→Z軸下（往後變小）循環",
-    "每段姿勢同步切換揮刀／大招／紅藍火焰刀／盾擋，圖片會變",
-    "角色圖鑑設計者詳情新增圖片循環播放，標示右移／右跳／左移／左跳／Z上／Z下",
+    "廣告牆改成每10秒出現一次、每次顯示3.5秒，其餘時間隱藏，戰鬥畫面更完整",
+    "左下角加成往左下角移動；加成清單展開限高不再蓋滿畫面（排版檢查無重疊）",
+    "設計者打架動畫增加5秒（週期4.8→9.8秒）平滑移動",
+    "怪少一半：蜂群5/10/20→3/5/10、BOSS群20→10、殭屍屍潮背景減半",
+    "戰力直接顯示在廣告牆裡，有空檔隨機出現；頂部戰力條收掉",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Fixed v210 install failure: repackaged with the correct packaging method (same content as v210); installs over the previous version keeping saves",
-    "Designer mech no longer moves one way: right, jump-right, left (flipped), jump-left, Z-up (bigger), Z-down (smaller) cycle",
-    "Pose changes each phase: saber swing, ultimate, red/blue flame saber, shield block",
-    "Character atlas designer detail adds looping image cycle labeled right/jump-right/left/jump-left/Z-up/Z-down",
+    "Ad wall now appears once every 10s for 3.5s, hidden otherwise for a cleaner battle view",
+    "Bonus moved to the bottom-left corner; bonus list height capped (layout checked, no overlaps)",
+    "Designer fight animation +5s (4.8s to 9.8s cycle) with smooth motion",
+    "Monsters halved: swarms 5/10/20 to 3/5/10, boss swarm 20 to 10, zombie horde background halved",
+    "Power now shows inside the ad wall, randomly when there is a gap; top power bar removed",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.8/PIXEL_ODYSSEY_v211.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.9/PIXEL_ODYSSEY_v212.apk",
   "apkSize": 5140163
 }
