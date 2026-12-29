@@ -1,19 +1,19 @@
 {
-  "versionCode": 206,
-  "versionName": "2.10.6",
-  "notes": "設計者機甲新動作：紅藍火焰刀、揮刀、盾擋、大招，戰鬥浮動氣場切換",
+  "versionCode": 207,
+  "versionName": "2.10.7",
+  "notes": "設計者機甲兩邊移動、Z軸上下、左右跳躍，圖鑑圖片循環播放",
   "changelog": [
-    "設計者機甲新增紅藍火焰刀自癒、揮刀、盾擋、大招四張新圖（英文UI字樣裁掉、去背）",
-    "戰鬥中機甲浮動＋氣場，每1.2秒切換火焰刀→揮刀→盾擋→大招，受傷時盾擋",
-    "圖鑑姿勢列擴充為11姿勢，標示火焰刀／揮刀／盾擋／大招",
+    "設計者機甲不再只朝一個方向：右移→右跳→左移（翻面）→左跳→Z軸上（往前變大）→Z軸下（往後變小）循環",
+    "每段姿勢同步切換揮刀／大招／紅藍火焰刀／盾擋，圖片會變",
+    "角色圖鑑設計者詳情新增圖片循環播放，標示右移／右跳／左移／左跳／Z上／Z下",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Designer mech adds red/blue flame saber heal, saber swing, shield block and ultimate poses (UI text cropped, background removed)",
-    "In battle the mech floats with qi aura and switches flame saber, swing, block and ultimate every 1.2s; hurt uses shield block",
-    "Atlas pose strip expands to 11 poses labeled flame saber, swing, block and ultimate",
+    "Designer mech no longer moves one way: right, jump-right, left (flipped), jump-left, Z-up (bigger), Z-down (smaller) cycle",
+    "Pose changes each phase: saber swing, ultimate, red/blue flame saber, shield block",
+    "Character atlas designer detail adds looping image cycle labeled right/jump-right/left/jump-left/Z-up/Z-down",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.6/PIXEL_ODYSSEY_v209.apk",
-  "apkSize": 5140163
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.7/PIXEL_ODYSSEY_v210.apk",
+  "apkSize": 5107371
 }
