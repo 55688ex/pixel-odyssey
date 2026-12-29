@@ -1,19 +1,19 @@
 {
-  "versionCode": 199,
-  "versionName": "2.9.9",
-  "notes": "每個選單與圖鑑都能收回去，圖鑑不再疊在一起卡住",
+  "versionCode": 200,
+  "versionName": "2.10.0",
+  "notes": "電光塔閃電更華麗，守軍沿格子攔截，聖誕樹LED全亮動起來",
   "changelog": [
-    "修選單/圖鑑收不回去：圖鑑面板被上列選單蓋住關閉鈕，現在每個圖鑑（武器庫/角色/加成/小遊戲庫/偶像/景點/耶誕樹/場地/敵人/簽名冊）右上角都有大大的黃色「關閉」按鈕，隨時收得回去",
-    "開一個圖鑑自動關掉其他圖鑑，不再疊在一起；關掉子圖鑑回到圖鑑資料庫，資料庫本身也能關",
-    "修「★武器卡」字樣誤印在聖誕樹等所有圖鑑卡片上、卡片上下重疊看不到字",
+    "電光塔的電更華麗：紫色光暈＋青色電身＋白芯、分支閃電、衝擊光圈火花、水晶旋轉電弧，連鎖最多5隻",
+    "旁邊史萊姆不再發呆：上下左右各一支，沿黑色格子列滑動攔截該側敵人放電攻擊；中間守主寶打漏網的",
+    "背景聖誕樹LED全亮動起來：小遊戲/縣市/球體/樹模式的樹都跑馬閃爍，不再有些不會亮",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Menu/atlas close fix: atlas panels were covered by the top menu bar; every atlas (weapons/characters/bonus/mini-games/idol/scenery/Christmas trees/venues/enemies/signature book) now has a big yellow Close button at the top right",
-    "Opening one atlas closes the others so they never stack; closing a child atlas returns to the atlas database, which also closes",
-    "Fixed the weapon-card label printing on every atlas card and cards overlapping vertically",
+    "Electric tower lightning is flashier: violet glow, cyan body, white core, branches, impact rings and sparks, rotating crystal arcs, chains up to 5",
+    "Defender slimes no longer idle: one each up/down/left/right slides along its grid lane to intercept and zap enemies; the center guardian mops up leaks at the treasure",
+    "Background Christmas tree LEDs now animate everywhere: mini-games, counties, ball scene and tree mode all chase and sparkle",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.9/PIXEL_ODYSSEY_v202.apk",
-  "apkSize": 4012655
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.0/PIXEL_ODYSSEY_v203.apk",
+  "apkSize": 3993647
 }
