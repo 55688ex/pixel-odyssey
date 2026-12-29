@@ -1,21 +1,21 @@
 {
-  "versionCode": 204,
-  "versionName": "2.10.4",
-  "notes": "底部25%廣告牆左資訊右加成翻牌，50張卡機率保底裝備升級",
+  "versionCode": 205,
+  "versionName": "2.10.5",
+  "notes": "設計者換黃金機甲：主畫面金白、戰鬥變身全身金色、氣場與喜怒哀樂",
   "changelog": [
-    "版面改頂部選單＋戰鬥區75%＋底部廣告牆25%固定，左輪播戰力/目的地/活動/掉寶，右顯示加成已裝備n/10與最近抽到卡片，聊天武器加成不與廣告牆重疊，支援安全區域",
-    "加成卡50張（N20/R15/SR10/SSR5，機率60/27/10/3），最多裝備10張，重複卡升級最高5級；過關結算在廣告牆翻3選1，翻牌1秒、SSR金光，顯示新卡/升級，可直接裝備或稍後，戰鬥不中斷",
-    "BOSS戰至少1張SR以上，首次通過新地區額外送1張，連續30次未出SSR下一次必出；自動模式5秒選稀有度最高（取代先前7秒）",
-    "同一次過關只能領一次，中途關閉重開保留同樣3張；圖鑑詳情卡圖不再蓋字，未獲得顯示剪影與取得方式",
+    "設計者 Mika 換成 Mika 提供的 AI 黃金機甲（7 張原圖去背照抄），取代原本黃金史萊姆",
+    "主畫面／待機是金色白色機甲，戰鬥模式變換全身金色機甲並自動輪換姿勢，層次更分明",
+    "機甲旁邊氣場全開：上升氣焰、旋轉氣環與光暈；喜💖 怒💢 哀💧 樂♪ 特效齊全",
+    "角色圖鑑設計者新卡加入 7 種姿勢列，問卷獎勵畫面同步換機甲；無雙20招、七彩雷射與首席VIP不變",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Layout: top menu + 75% battle area + fixed bottom 25% ad wall; left rotates power/destination/activity/loot, right shows equipped bonus n/10 and last drawn card; chat/weapon/bonus buttons no longer overlap the wall; safe-area support",
-    "50 bonus cards (N20/R15/SR10/SSR5 at 60/27/10/3%), equip up to 10, duplicates upgrade to Lv5; after a clear, flip 3 pick 1 in the ad wall with 1s flip, SSR gold light, NEW/UPGRADE labels, equip now or later, battle never interrupted",
-    "BOSS clears guarantee SR+, first clear in a new region grants an extra card, 30 clears without SSR guarantee one next; auto mode picks highest rarity in 5s (replacing the earlier 7s)",
-    "Each clear can be claimed once; closing and reopening keeps the same 3 cards; atlas detail art no longer covers text, unowned cards show silhouette and how to obtain",
+    "Designer Mika now uses Mika's AI-drawn golden mech (7 supplied poses, background removed only), replacing the golden slime",
+    "Main/idle screen shows the gold-and-white mech; battle mode transforms into the full-gold mech with auto-changing poses and clearer layering",
+    "Qi aura beside the mech: rising flames, rotating rings and glow, plus joy/anger/sorrow emotion effects",
+    "Character atlas designer card adds a 7-pose strip and the survey reward screen shows the mech; 20 musou moves, rainbow laser and VIP status unchanged",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.4/PIXEL_ODYSSEY_v207.apk",
-  "apkSize": 4020847
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.5/PIXEL_ODYSSEY_v208.apk",
+  "apkSize": 4509006
 }
