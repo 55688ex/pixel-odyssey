@@ -1,21 +1,19 @@
 {
-  "versionCode": 205,
-  "versionName": "2.10.5",
-  "notes": "設計者換黃金機甲：主畫面金白、戰鬥變身全身金色、氣場與喜怒哀樂",
+  "versionCode": 206,
+  "versionName": "2.10.6",
+  "notes": "設計者機甲新動作：紅藍火焰刀、揮刀、盾擋、大招，戰鬥浮動氣場切換",
   "changelog": [
-    "設計者 Mika 換成 Mika 提供的 AI 黃金機甲（7 張原圖去背照抄），取代原本黃金史萊姆",
-    "主畫面／待機是金色白色機甲，戰鬥模式變換全身金色機甲並自動輪換姿勢，層次更分明",
-    "機甲旁邊氣場全開：上升氣焰、旋轉氣環與光暈；喜💖 怒💢 哀💧 樂♪ 特效齊全",
-    "角色圖鑑設計者新卡加入 7 種姿勢列，問卷獎勵畫面同步換機甲；無雙20招、七彩雷射與首席VIP不變",
+    "設計者機甲新增紅藍火焰刀自癒、揮刀、盾擋、大招四張新圖（英文UI字樣裁掉、去背）",
+    "戰鬥中機甲浮動＋氣場，每1.2秒切換火焰刀→揮刀→盾擋→大招，受傷時盾擋",
+    "圖鑑姿勢列擴充為11姿勢，標示火焰刀／揮刀／盾擋／大招",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Designer Mika now uses Mika's AI-drawn golden mech (7 supplied poses, background removed only), replacing the golden slime",
-    "Main/idle screen shows the gold-and-white mech; battle mode transforms into the full-gold mech with auto-changing poses and clearer layering",
-    "Qi aura beside the mech: rising flames, rotating rings and glow, plus joy/anger/sorrow emotion effects",
-    "Character atlas designer card adds a 7-pose strip and the survey reward screen shows the mech; 20 musou moves, rainbow laser and VIP status unchanged",
+    "Designer mech adds red/blue flame saber heal, saber swing, shield block and ultimate poses (UI text cropped, background removed)",
+    "In battle the mech floats with qi aura and switches flame saber, swing, block and ultimate every 1.2s; hurt uses shield block",
+    "Atlas pose strip expands to 11 poses labeled flame saber, swing, block and ultimate",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.5/PIXEL_ODYSSEY_v208.apk",
-  "apkSize": 4509006
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.6/PIXEL_ODYSSEY_v209.apk",
+  "apkSize": 5140163
 }
