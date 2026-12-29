@@ -1,19 +1,21 @@
 {
-  "versionCode": 200,
-  "versionName": "2.10.0",
-  "notes": "電光塔閃電更華麗，守軍沿格子攔截，聖誕樹LED全亮動起來",
+  "versionCode": 201,
+  "versionName": "2.10.1",
+  "notes": "西部牛仔手動瞄準開槍，場景整理看得懂，廣告看板講目的地，季節天氣隨機進看板",
   "changelog": [
-    "電光塔的電更華麗：紫色光暈＋青色電身＋白芯、分支閃電、衝擊光圈火花、水晶旋轉電弧，連鎖最多5隻",
-    "旁邊史萊姆不再發呆：上下左右各一支，沿黑色格子列滑動攔截該側敵人放電攻擊；中間守主寶打漏網的",
-    "背景聖誕樹LED全亮動起來：小遊戲/縣市/球體/樹模式的樹都跑馬閃爍，不再有些不會亮",
+    "西部牛仔射擊：左邊黑框點一下切手動、自動瞄準歹徒（紅準星），槍往前指，點畫面開槍有火花、槍動畫2秒；右邊按鍵開自動開槍",
+    "場景整理：縣市背景壓暗成背景幕，頂部標示牌寫地點與偶像巡迴戰鬥舞台，地面舞台帶讓角色跳出來；三選一改「選一張加成卡強化隊伍」",
+    "廣告看板簡化：中央大字告訴你正要去哪裡（到站顯示現在在），垃圾話左右各一行，不塞雜訊",
+    "冬季・多雲・白天不再固定右下角擋位置，改在廣告牆裡隨機出現、淡入淡出，不擋字",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Electric tower lightning is flashier: violet glow, cyan body, white core, branches, impact rings and sparks, rotating crystal arcs, chains up to 5",
-    "Defender slimes no longer idle: one each up/down/left/right slides along its grid lane to intercept and zap enemies; the center guardian mops up leaks at the treasure",
-    "Background Christmas tree LEDs now animate everywhere: mini-games, counties, ball scene and tree mode all chase and sparkle",
+    "Western shooter: tap the left black box for manual mode with auto-aim (red crosshair), gun points forward, tap anywhere to fire with muzzle sparks and a 2s gun animation; right button toggles auto-fire",
+    "Scene cleanup: county backdrop dimmed, caption plate shows place + idol tour battle stage, darker stage band; bonus pick now says pick a card to strengthen your team",
+    "Billboard simplified: big center line tells you where you are heading (or where you are), one trash-talk line per side, no clutter",
+    "Season/weather/daypart no longer fixed bottom-right; it appears randomly inside the billboard, fading in/out without covering text",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.0/PIXEL_ODYSSEY_v203.apk",
-  "apkSize": 3993647
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.1/PIXEL_ODYSSEY_v204.apk",
+  "apkSize": 4000367
 }
