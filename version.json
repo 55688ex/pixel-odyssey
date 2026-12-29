@@ -1,21 +1,21 @@
 {
-  "versionCode": 202,
-  "versionName": "2.10.2",
-  "notes": "史萊姆賽跑大改30秒五階段下注賠率應援香蕉，修結算代幣錯誤訊息",
+  "versionCode": 203,
+  "versionName": "2.10.3",
+  "notes": "電光塔30秒四階段充能單體連鎖大招，塔放大1.3泡泡不蓋HUD",
   "changelog": [
-    "史萊姆賽跑大改：固定30秒——0–5秒下注看賠率選一隻押10代幣、5–12秒起跑、12–22秒道具亂鬥（落後易拿強道具但不保證逆轉）、22–27秒落後爆發、27–30秒慢動作衝線",
-    "手動模式：右下大按鈕應援（押的那隻加速2秒）與香蕉（選對手滑倒1秒）各限1次；按鈕發黃光是最佳時機，按準效果加強、獎勵+20%。自動模式AI隨機時機代放，超車與衝線鏡頭拉近，隨時切手動已用次數保留",
-    "垃圾話：露米囂張、星拉中二、月雅腹黑、雪恩毒舌、桃兒嘴硬，開場/超車/被陰/奪冠/墊底各5句；同時只顯示1個泡泡1.5秒，不擋賽道與按鈕",
-    "修結算畫面被「Not enough CUR_TOKEN」蓋住：賽跑改獨立代幣結算，押注不夠錢押多少算多少、獎勵只發一次、永不扣成負數",
+    "電光塔改30秒四階段：0–5秒水晶充能敵人登場、5–15秒單體電擊閃白噴火花、15–24秒連鎖閃電最多跳5隻、24–30秒大招清場掉寶結算",
+    "手動充能滿按右下⚡大招清場，自動AI代放可隨時切換；塔放大1.3倍最亮，閃電鋸齒白芯藍外光，背景空格調暗，範圍圈改淡，大招輕震不狂閃",
+    "擊退與主堡血量縮小放左右上角，垃圾話同時只顯示1個泡泡不蓋選單血量和塔，💢只在說話角色頭上，SKIP按鈕放大好按",
+    "垃圾話開場/連鎖/大招/掉寶各5句；結算代幣只發一次，x3與暫停正常",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Slime Race overhaul: fixed 30s — 0-5s betting odds (pick one, 10-token stake), 5-12s start, 12-22s item brawl (trailing racers draw stronger items, comeback not guaranteed), 22-27s trailing burst, 27-30s slow-motion finish",
-    "Manual: big bottom-right Cheer (your pick speeds up 2s) and Banana (pick a rival to slip 1s), once each; gold glow marks best timing — hit it for a stronger effect and +20% reward. Auto: AI fires skills at random times, camera zooms on overtakes and the finish; switch to manual anytime, used counts are kept",
-    "Trash talk: cocky Lumi, chuuni Starla, scheming Luna, sharp-tongued Snow, stubborn Peach — 5 lines each for start/overtake/hit/win/last; one bubble at a time for 1.5s, never covering track or buttons",
-    "Fixed the payout screen being covered by a 'Not enough CUR_TOKEN' error: the race now settles tokens itself — stake clamps to your wallet, reward granted exactly once, balance never goes negative",
+    "Electric Tower is now 30s in four stages: 0-5s crystal charging as enemies enter, 5-15s single-target zaps with white flash and sparks, 15-24s chain lightning up to 5 targets, 24-30s ultimate clear, loot and settlement",
+    "Manual: tap the bottom-right ultimate button when charged; auto AI fires it and you can switch anytime. Tower is 1.3x bigger and brightest, jagged white-core blue lightning, dimmer background and grid, fainter range ring, gentle ult shake",
+    "KO count and base HP shrunk into the top corners; one trash-talk bubble at a time, never covering menu, HP or tower; the anger mark sits only on the speaker; bigger SKIP button",
+    "Trash talk: 5 lines each for opening/chain/ultimate/loot; tokens granted exactly once; x3 and pause work normally",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.2/PIXEL_ODYSSEY_v205.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.3/PIXEL_ODYSSEY_v206.apk",
   "apkSize": 4012655
 }
