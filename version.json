@@ -1,17 +1,19 @@
 {
-  "versionCode": 198,
-  "versionName": "2.9.8",
-  "notes": "緊急修上列選單全部打不開，聖誕樹 LED 燈恢復亮閃旋轉",
+  "versionCode": 199,
+  "versionName": "2.9.9",
+  "notes": "每個選單與圖鑑都能收回去，圖鑑不再疊在一起卡住",
   "changelog": [
-    "緊急修上列選單全部打不開（選單/聖誕樹/迷你遊戲/偶像/系統）：下拉面板被選單列裁掉、三選一畫布擋住點擊，現在隨時可點開，暫停時也一樣",
-    "聖誕樹恢復閃閃發光會旋轉：LED 燈亮、閃爍、旋轉星光，樹頂星脈動，但光輝不噴出來",
+    "修選單/圖鑑收不回去：圖鑑面板被上列選單蓋住關閉鈕，現在每個圖鑑（武器庫/角色/加成/小遊戲庫/偶像/景點/耶誕樹/場地/敵人/簽名冊）右上角都有大大的黃色「關閉」按鈕，隨時收得回去",
+    "開一個圖鑑自動關掉其他圖鑑，不再疊在一起；關掉子圖鑑回到圖鑑資料庫，資料庫本身也能關",
+    "修「★武器卡」字樣誤印在聖誕樹等所有圖鑑卡片上、卡片上下重疊看不到字",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Emergency menu fix: top-row menus (Menu/Tree/Mini-games/Idol/System) were clipped by the menu bar and blocked by the bonus-pick canvas; they open anytime now, even while paused",
-    "Christmas tree sparkles again: bright twinkling LED lights, rotating sparkles and a pulsing top star, with no halo spraying out",
+    "Menu/atlas close fix: atlas panels were covered by the top menu bar; every atlas (weapons/characters/bonus/mini-games/idol/scenery/Christmas trees/venues/enemies/signature book) now has a big yellow Close button at the top right",
+    "Opening one atlas closes the others so they never stack; closing a child atlas returns to the atlas database, which also closes",
+    "Fixed the weapon-card label printing on every atlas card and cards overlapping vertically",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.8/PIXEL_ODYSSEY_v201.apk",
-  "apkSize": 4005935
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.9.9/PIXEL_ODYSSEY_v202.apk",
+  "apkSize": 4012655
 }
