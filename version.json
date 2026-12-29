@@ -1,19 +1,21 @@
 {
-  "versionCode": 207,
-  "versionName": "2.10.7",
-  "notes": "設計者機甲兩邊移動、Z軸上下、左右跳躍，圖鑑圖片循環播放",
+  "versionCode": 208,
+  "versionName": "2.10.8",
+  "notes": "修復 v210 安裝失敗重新打包，設計者機甲兩邊移動、Z軸上下、左右跳躍，圖鑑圖片循環播放",
   "changelog": [
+    "修復 v210 安裝失敗：改回正確打包方式重新打包（遊戲內容同 v210），可正常覆蓋安裝並保留存檔",
     "設計者機甲不再只朝一個方向：右移→右跳→左移（翻面）→左跳→Z軸上（往前變大）→Z軸下（往後變小）循環",
     "每段姿勢同步切換揮刀／大招／紅藍火焰刀／盾擋，圖片會變",
     "角色圖鑑設計者詳情新增圖片循環播放，標示右移／右跳／左移／左跳／Z上／Z下",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
+    "Fixed v210 install failure: repackaged with the correct packaging method (same content as v210); installs over the previous version keeping saves",
     "Designer mech no longer moves one way: right, jump-right, left (flipped), jump-left, Z-up (bigger), Z-down (smaller) cycle",
     "Pose changes each phase: saber swing, ultimate, red/blue flame saber, shield block",
     "Character atlas designer detail adds looping image cycle labeled right/jump-right/left/jump-left/Z-up/Z-down",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.7/PIXEL_ODYSSEY_v210.apk",
-  "apkSize": 5107371
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.8/PIXEL_ODYSSEY_v211.apk",
+  "apkSize": 5140163
 }
