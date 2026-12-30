@@ -1,23 +1,23 @@
 {
-  "versionCode": 209,
-  "versionName": "2.10.9",
-  "notes": "廣告牆10秒出現一次每次3.5秒、加成移左下角、設計者動畫加5秒、怪少一半、戰力進廣告牆",
+  "versionCode": 210,
+  "versionName": "2.11.0",
+  "notes": "併回Grok魔改、主力女歌手史萊姆寵物、新角星拉粉紫機甲、Mika砍殺沉浸、說明書重寫",
   "changelog": [
-    "廣告牆改成每10秒出現一次、每次顯示3.5秒，其餘時間隱藏，戰鬥畫面更完整",
-    "左下角加成往左下角移動；加成清單展開限高不再蓋滿畫面（排版檢查無重疊）",
-    "設計者打架動畫增加5秒（週期4.8→9.8秒）平滑移動",
-    "怪少一半：蜂群5/10/20→3/5/10、BOSS群20→10、殭屍屍潮背景減半",
-    "戰力直接顯示在廣告牆裡，有空檔隨機出現；頂部戰力條收掉",
+    "併回 Grok 魔改版面：左右欄選單、格子地面、統一對話窗、技能系統取代武器（舊武器轉技能經驗）",
+    "主力改女歌手、史萊姆變寵物養：設計者 Mika 站前面打，寵物史萊姆跟隨陪伴應援",
+    "新角星拉・粉紫機甲登場角色圖鑑：XY 八方位移動、戰鬥姿勢、喜怒哀樂表情",
+    "Mika 砍殺沉浸加強：紅藍火焰刀光、火焰月牙、命中火花碎片、氣場與金色五芒星召喚陣",
+    "使用者說明書與設計者說明書重寫，內容配合女歌手主力與史萊姆寵物",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Ad wall now appears once every 10s for 3.5s, hidden otherwise for a cleaner battle view",
-    "Bonus moved to the bottom-left corner; bonus list height capped (layout checked, no overlaps)",
-    "Designer fight animation +5s (4.8s to 9.8s cycle) with smooth motion",
-    "Monsters halved: swarms 5/10/20 to 3/5/10, boss swarm 20 to 10, zombie horde background halved",
-    "Power now shows inside the ad wall, randomly when there is a gap; top power bar removed",
+    "Merged the Grok revamp: side-rail menus, grid ground, unified dialog, skill system replacing weapons (old weapons convert to skill XP)",
+    "Female singers are now the main force and slimes are pets: Designer Mika fights up front, pet slimes follow and cheer",
+    "New character Starla Pink-Purple Mech in the atlas: XY 8-direction movement, battle poses, joy/anger/sorrow expressions",
+    "Mika slash immersion: red/blue flame trails, flame crescents, hit sparks and shards, aura and golden pentagram summoning circle",
+    "User and designer manuals rewritten for the singer-led, pet-slime content",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.10.9/PIXEL_ODYSSEY_v212.apk",
-  "apkSize": 5140163
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.0/PIXEL_ODYSSEY_v213.apk",
+  "apkSize": 5876278
 }
