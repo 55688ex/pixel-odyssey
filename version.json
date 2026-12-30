@@ -1,21 +1,21 @@
 {
-  "versionCode": 216,
-  "versionName": "2.11.6",
-  "notes": "新角月雅紅白薩滿＋桃兒刺客歌手",
+  "versionCode": 217,
+  "versionName": "2.11.7",
+  "notes": "反派鍵盤叛軍 Boss 15 隻分散五難度",
   "changelog": [
-    "新增紅白歌手月雅・紅白薩滿（簽名冊 Luna 簽名）：職業薩滿，戰歌詠唱支援回復／攻速UP／防禦UP，必殺神樂振舞",
-    "月雅專屬史萊姆・紅跟著她上場，八方位／戰鬥／喜怒哀樂圖鑑",
-    "追加刺客型歌手桃兒・粉綠刺客歌手（簽名冊未用過名字 Peach）：影步走路八方位、戰鬥突進、技能雙匕連刺／粉紅音刃／背刺暴擊／終幕桃色暗殺",
-    "桃兒專屬史萊姆・粉綠跟隨；桌布圖鑑新增月雅與桃兒右下簽名桌布可下載",
+    "新增反派敵人 Boss：依概念圖做鍵盤叛軍 15 隻，依難度換色（簡單毒綠／普通冰藍／困難紫焰／地獄血紅／超地獄暗金）",
+    "分散五個等級難度各 3 隻：簡單小鍵／Esc逃兵／酸語新兵、普通鍵盤刺客／Ctrl叛將／留言狙擊手、困難鍵盤盾衛／Shift狂戰／炎上指揮官、地獄鍵盤魔將／Delete處刑者／酸民軍團長、超地獄鍵盤叛軍王／終幕鍵盤魔王／全知酸民帝",
+    "Boss 圖鑑：點開看走路動畫、💢生氣表情、被打敗跪地上消失；等級／職業／技能／出沒縣市隨難度提升",
+    "戰鬥中反派 Boss 輪流登場，走路生氣、尾段跪地消失",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New red-white singer Luna the Shaman (signature-book Luna): war-song support heal / attack-speed up / defense up, finale Kagura dance",
-    "Luna's exclusive red pet slime follows her; 8-direction / battle / expression atlas",
-    "New assassin singer Peach (unused signature-book name): shadow-step walk, battle dash, twin-dagger / sound-blade / backstab skills",
-    "Peach's exclusive pink-green pet slime follows; Luna and Peach signed wallpapers added for download",
+    "New villain Bosses: 15 Keyboard Rebels from the concept art, recolored per difficulty (green / ice blue / purple / blood red / dark gold)",
+    "3 bosses per difficulty across Easy / Normal / Hard / Hell / Abyss, with rising level, job, skill and home county",
+    "Boss atlas: tap to see the walk cycle, angry expression, and kneel-and-vanish defeat pose",
+    "Villain Bosses rotate into battle, walking angrily and kneeling away at the end",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.6/PIXEL_ODYSSEY_v219.apk",
-  "apkSize": 8417997
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.7/PIXEL_ODYSSEY_v220.apk",
+  "apkSize": 8976339
 }
