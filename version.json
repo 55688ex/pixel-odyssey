@@ -1,17 +1,17 @@
 {
-  "versionCode": 219,
-  "versionName": "2.11.9",
-  "notes": "點時間電池省電掛機聖誕樹模式",
+  "versionCode": 220,
+  "versionName": "2.11.10",
+  "notes": "圖鑑填滿畫面、回上一頁、角色詳情捲動",
   "changelog": [
-    "點右上角時間／電池顯示，直接進入省電掛機聖誕樹模式",
-    "只跑聖誕樹全速掛機賺收益，點畫面或「回到遊戲」離開",
+    "圖鑑打開填滿整個畫面，頂部加「← 回上一頁」按鈕",
+    "角色圖鑑詳情改內部捲動，往下滑看八方位／戰鬥／表情，不再被底部裁切",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Tap the clock / battery display to enter power-saving Christmas tree idle mode",
-    "Tree-only full-speed idle rewards; tap the screen or Back to Game to exit",
+    "Atlases now fill the whole screen with a Back button on top",
+    "Character detail scrolls inside the panel — scroll down for directions, battle and expressions",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.9/PIXEL_ODYSSEY_v222.apk",
-  "apkSize": 8976363
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.10/PIXEL_ODYSSEY_v223.apk",
+  "apkSize": 8976339
 }
