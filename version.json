@@ -1,17 +1,15 @@
 {
-  "versionCode": 213,
-  "versionName": "2.11.3",
-  "notes": "桌布各角色簽名、背景音雜音修復",
+  "versionCode": 214,
+  "versionName": "2.11.4",
+  "notes": "使用者說明書標題整理",
   "changelog": [
-    "桌布右下簽名改各角色簽名：星拉用新角色簽名，不是每張都 Mika",
-    "背景音雜音修復：環境雨聲預設關，背景音樂只播指定 YouTube 曲目",
+    "使用者說明書標題拿掉「（重寫版）」字樣",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Wallpaper signatures are now per character: Starla signs as the new character, not Mika on every one",
-    "Background noise fixed: ambient rain off by default, BGM is the designated YouTube track only",
+    "Removed the '(rewritten edition)' wording from the user manual title",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.3/PIXEL_ODYSSEY_v216.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.4/PIXEL_ODYSSEY_v217.apk",
   "apkSize": 7003073
 }
