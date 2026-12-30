@@ -1,19 +1,17 @@
 {
-  "versionCode": 222,
-  "versionName": "2.12.0",
-  "notes": "魔女命運殿堂",
+  "versionCode": 223,
+  "versionName": "2.12.1",
+  "notes": "魔女魔法圖更新",
   "changelog": [
-    "新增魔女命運殿堂：偶像選單進入，兩段式命運揭示→選擇施法",
-    "12 種命運條件讀真實資料（粉絲/戰力/等級/Boss擊殺/技能/史萊姆），12 種魔法有冷卻不扣金幣",
-    "裝備詛咒、粉絲暴動、技能封印等重大負面需二次確認，效果到期自動結束",
+    "魔女命運殿堂第 7–12 招換上新圖：粉絲暴動、魔物召喚、演唱會奇蹟、技能封印、命運轉盤、女巫的禮物",
+    "12 種魔法現在全部有專屬圖片",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New Witch's Destiny Chamber in the Idol menu: fate reveal, then choose a spell",
-    "12 fate conditions from real data (fans/power/level/Boss kills/skills/slimes), 12 spells with cooldowns and no gold cost",
-    "Major negative spells need double confirmation; effects expire automatically",
+    "New artwork for Witch spells 7-12: Fan Riot, Monster Summon, Concert Miracle, Skill Seal, Fate Wheel, Witch's Gift",
+    "All 12 spells now have their own artwork",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.12.0/PIXEL_ODYSSEY_v225.apk",
-  "apkSize": 9222845
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.12.1/PIXEL_ODYSSEY_v226.apk",
+  "apkSize": 9415861
 }
