@@ -1,15 +1,27 @@
 {
-  "versionCode": 214,
-  "versionName": "2.11.4",
-  "notes": "使用者說明書標題整理",
+  "versionCode": 215,
+  "versionName": "2.11.5",
+  "notes": "圖鑑補齊、寵物職業等級、五難度、問卷獎勵",
   "changelog": [
-    "使用者說明書標題拿掉「（重寫版）」字樣",
+    "圖鑑資料庫補齊：簽名冊、角色動作、敵人圖庫、手機桌布、寵物表情圖鑑（史萊姆眼睛表情包12種）",
+    "史萊姆都有眼睛了，背面也貼眼睛表情貼紙",
+    "寵物有職業會打架：補師治癒、法師星光彈、坦克盾擋；打怪升級解鎖技能，經驗分配可在寵物圖鑑切換",
+    "隊長開會打歌加粉絲，明星培養兼打怪衝粉絲開演唱會",
+    "五個難度：簡單、普通、困難、地獄、超地獄（目標20000金幣）",
+    "敵人圖庫怪分散全台22縣市，敵人也有等級與職業跟我們一樣",
+    "之前問卷放回選單，完成送設計者機甲＋金幣1600＋粉絲300（領一次）",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Removed the '(rewritten edition)' wording from the user manual title",
+    "Atlas database complete: signature book, motion lab, enemy atlas, wallpapers, pet expression atlas (12 eye stickers)",
+    "Slimes have eyes now, including an eye sticker on the back view",
+    "Pets have jobs and fight: healer, mage, tank; level up to unlock skills, EXP allocation in the pet atlas",
+    "Captain meeting sing-battle gains fans; star cultivation while fighting rushes fans toward concerts",
+    "Five difficulties: Easy, Normal, Hard, Hell, Abyss (20,000 gold goal)",
+    "Atlas monsters scattered across all 22 Taiwan counties/cities, with levels and jobs like our party",
+    "Previous survey is back in the menu; completing it grants designer mech + 1600 gold + 300 fans (once)",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.4/PIXEL_ODYSSEY_v217.apk",
-  "apkSize": 7003073
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.5/PIXEL_ODYSSEY_v218.apk",
+  "apkSize": 7011441
 }
