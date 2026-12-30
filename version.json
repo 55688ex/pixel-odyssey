@@ -1,21 +1,17 @@
 {
-  "versionCode": 217,
-  "versionName": "2.11.7",
-  "notes": "反派鍵盤叛軍 Boss 15 隻分散五難度",
+  "versionCode": 218,
+  "versionName": "2.11.8",
+  "notes": "難度頁 START 上移不用下滑",
   "changelog": [
-    "新增反派敵人 Boss：依概念圖做鍵盤叛軍 15 隻，依難度換色（簡單毒綠／普通冰藍／困難紫焰／地獄血紅／超地獄暗金）",
-    "分散五個等級難度各 3 隻：簡單小鍵／Esc逃兵／酸語新兵、普通鍵盤刺客／Ctrl叛將／留言狙擊手、困難鍵盤盾衛／Shift狂戰／炎上指揮官、地獄鍵盤魔將／Delete處刑者／酸民軍團長、超地獄鍵盤叛軍王／終幕鍵盤魔王／全知酸民帝",
-    "Boss 圖鑑：點開看走路動畫、💢生氣表情、被打敗跪地上消失；等級／職業／技能／出沒縣市隨難度提升",
-    "戰鬥中反派 Boss 輪流登場，走路生氣、尾段跪地消失",
+    "難度選擇頁：右下「出發 START」往上移，不用下滑就看得到",
+    "五個難度卡改一列排齊（簡單／普通／困難／地獄／超地獄），返回與 START 固定在卡片底部",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New villain Bosses: 15 Keyboard Rebels from the concept art, recolored per difficulty (green / ice blue / purple / blood red / dark gold)",
-    "3 bosses per difficulty across Easy / Normal / Hard / Hell / Abyss, with rising level, job, skill and home county",
-    "Boss atlas: tap to see the walk cycle, angry expression, and kneel-and-vanish defeat pose",
-    "Villain Bosses rotate into battle, walking angrily and kneeling away at the end",
+    "Difficulty screen: the START button moved up, no scrolling needed to see it",
+    "All five difficulty cards now fit in one row, with Back and START pinned to the card bottom",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.7/PIXEL_ODYSSEY_v220.apk",
-  "apkSize": 8976339
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.8/PIXEL_ODYSSEY_v221.apk",
+  "apkSize": 8976363
 }
