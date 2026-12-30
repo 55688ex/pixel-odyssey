@@ -1,19 +1,17 @@
 {
-  "versionCode": 212,
-  "versionName": "2.11.2",
-  "notes": "手機桌布圖鑑可下載、右下角設計者簽名",
+  "versionCode": 213,
+  "versionName": "2.11.3",
+  "notes": "桌布各角色簽名、背景音雜音修復",
   "changelog": [
-    "新增手機桌布圖鑑（系統→圖鑑資料庫）：3 張 1080×2400 桌布可下載",
-    "桌布右下角金色簽名 Mika Design",
-    "主頁右下角加成不再顯示（v214）",
+    "桌布右下簽名改各角色簽名：星拉用新角色簽名，不是每張都 Mika",
+    "背景音雜音修復：環境雨聲預設關，背景音樂只播指定 YouTube 曲目",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New Phone Wallpaper Atlas (System > Atlas Database): 3 downloadable 1080x2400 wallpapers",
-    "Gold Mika Design signature at the bottom-right of each wallpaper",
-    "Bonus bar no longer shown on the home screen (v214)",
+    "Wallpaper signatures are now per character: Starla signs as the new character, not Mika on every one",
+    "Background noise fixed: ambient rain off by default, BGM is the designated YouTube track only",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.2/PIXEL_ODYSSEY_v215.apk",
-  "apkSize": 6867905
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.3/PIXEL_ODYSSEY_v216.apk",
+  "apkSize": 7003073
 }
