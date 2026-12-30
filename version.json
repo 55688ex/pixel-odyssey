@@ -1,17 +1,17 @@
 {
-  "versionCode": 220,
-  "versionName": "2.11.10",
-  "notes": "圖鑑填滿畫面、回上一頁、角色詳情捲動",
+  "versionCode": 221,
+  "versionName": "2.11.11",
+  "notes": "小遊戲全做聲音",
   "changelog": [
-    "圖鑑打開填滿整個畫面，頂部加「← 回上一頁」按鈕",
-    "角色圖鑑詳情改內部捲動，往下滑看八方位／戰鬥／表情，不再被底部裁切",
+    "33 款小遊戲都加聲音：彈珠釘聲、釣魚水花、刮刮摩擦、骰子、西部槍聲、打地鼠敲擊、保齡球撞瓶、跳舞掌聲等",
+    "開場哨聲、最後 3 秒倒數、結算號角，音效開關可關",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Atlases now fill the whole screen with a Back button on top",
-    "Character detail scrolls inside the panel — scroll down for directions, battle and expressions",
+    "All 33 mini-games now have sound: pachinko pins, fishing splashes, scratch, dice, western shots, whack bonks, bowling pins, dance claps and more",
+    "Start whistle, final 3-second countdown and payout fanfare; toggle in SFX settings",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.10/PIXEL_ODYSSEY_v223.apk",
-  "apkSize": 8976339
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.11/PIXEL_ODYSSEY_v224.apk",
+  "apkSize": 8980435
 }
