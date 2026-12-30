@@ -1,17 +1,19 @@
 {
-  "versionCode": 221,
-  "versionName": "2.11.11",
-  "notes": "小遊戲全做聲音",
+  "versionCode": 222,
+  "versionName": "2.12.0",
+  "notes": "魔女命運殿堂",
   "changelog": [
-    "33 款小遊戲都加聲音：彈珠釘聲、釣魚水花、刮刮摩擦、骰子、西部槍聲、打地鼠敲擊、保齡球撞瓶、跳舞掌聲等",
-    "開場哨聲、最後 3 秒倒數、結算號角，音效開關可關",
+    "新增魔女命運殿堂：偶像選單進入，兩段式命運揭示→選擇施法",
+    "12 種命運條件讀真實資料（粉絲/戰力/等級/Boss擊殺/技能/史萊姆），12 種魔法有冷卻不扣金幣",
+    "裝備詛咒、粉絲暴動、技能封印等重大負面需二次確認，效果到期自動結束",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "All 33 mini-games now have sound: pachinko pins, fishing splashes, scratch, dice, western shots, whack bonks, bowling pins, dance claps and more",
-    "Start whistle, final 3-second countdown and payout fanfare; toggle in SFX settings",
+    "New Witch's Destiny Chamber in the Idol menu: fate reveal, then choose a spell",
+    "12 fate conditions from real data (fans/power/level/Boss kills/skills/slimes), 12 spells with cooldowns and no gold cost",
+    "Major negative spells need double confirmation; effects expire automatically",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.11/PIXEL_ODYSSEY_v224.apk",
-  "apkSize": 8980435
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.12.0/PIXEL_ODYSSEY_v225.apk",
+  "apkSize": 9222845
 }
