@@ -1,23 +1,15 @@
 {
-  "versionCode": 210,
-  "versionName": "2.11.0",
-  "notes": "併回Grok魔改、主力女歌手史萊姆寵物、新角星拉粉紫機甲、Mika砍殺沉浸、說明書重寫",
+  "versionCode": 211,
+  "versionName": "2.11.1",
+  "notes": "主頁右下角加成不再顯示",
   "changelog": [
-    "併回 Grok 魔改版面：左右欄選單、格子地面、統一對話窗、技能系統取代武器（舊武器轉技能經驗）",
-    "主力改女歌手、史萊姆變寵物養：設計者 Mika 站前面打，寵物史萊姆跟隨陪伴應援",
-    "新角星拉・粉紫機甲登場角色圖鑑：XY 八方位移動、戰鬥姿勢、喜怒哀樂表情",
-    "Mika 砍殺沉浸加強：紅藍火焰刀光、火焰月牙、命中火花碎片、氣場與金色五芒星召喚陣",
-    "使用者說明書與設計者說明書重寫，內容配合女歌手主力與史萊姆寵物",
+    "主頁（標題畫面）右下角加成列不再顯示，進遊戲後照常顯示",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Merged the Grok revamp: side-rail menus, grid ground, unified dialog, skill system replacing weapons (old weapons convert to skill XP)",
-    "Female singers are now the main force and slimes are pets: Designer Mika fights up front, pet slimes follow and cheer",
-    "New character Starla Pink-Purple Mech in the atlas: XY 8-direction movement, battle poses, joy/anger/sorrow expressions",
-    "Mika slash immersion: red/blue flame trails, flame crescents, hit sparks and shards, aura and golden pentagram summoning circle",
-    "User and designer manuals rewritten for the singer-led, pet-slime content",
+    "The bonus bar at the bottom-right of the home/title screen is no longer shown; it still appears in game",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.0/PIXEL_ODYSSEY_v213.apk",
-  "apkSize": 5876278
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.1/PIXEL_ODYSSEY_v214.apk",
+  "apkSize": 5876302
 }
