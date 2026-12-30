@@ -1,15 +1,19 @@
 {
-  "versionCode": 211,
-  "versionName": "2.11.1",
-  "notes": "主頁右下角加成不再顯示",
+  "versionCode": 212,
+  "versionName": "2.11.2",
+  "notes": "手機桌布圖鑑可下載、右下角設計者簽名",
   "changelog": [
-    "主頁（標題畫面）右下角加成列不再顯示，進遊戲後照常顯示",
+    "新增手機桌布圖鑑（系統→圖鑑資料庫）：3 張 1080×2400 桌布可下載",
+    "桌布右下角金色簽名 Mika Design",
+    "主頁右下角加成不再顯示（v214）",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "The bonus bar at the bottom-right of the home/title screen is no longer shown; it still appears in game",
+    "New Phone Wallpaper Atlas (System > Atlas Database): 3 downloadable 1080x2400 wallpapers",
+    "Gold Mika Design signature at the bottom-right of each wallpaper",
+    "Bonus bar no longer shown on the home screen (v214)",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.1/PIXEL_ODYSSEY_v214.apk",
-  "apkSize": 5876302
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.11.2/PIXEL_ODYSSEY_v215.apk",
+  "apkSize": 6867905
 }
