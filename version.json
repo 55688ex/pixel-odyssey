@@ -1,17 +1,17 @@
 {
-  "versionCode": 223,
-  "versionName": "2.12.1",
-  "notes": "魔女魔法圖更新",
+  "versionCode": 224,
+  "versionName": "2.12.2",
+  "notes": "畫面右邊裁切修復",
   "changelog": [
-    "魔女命運殿堂第 7–12 招換上新圖：粉絲暴動、魔物召喚、演唱會奇蹟、技能封印、命運轉盤、女巫的禮物",
-    "12 種魔法現在全部有專屬圖片",
+    "修復戰鬥畫面右邊被裁切變黑、看起來卡住：畫布強制貼合左右欄之間完整顯示",
+    "轉向、切換回遊戲時自動重新校正畫面尺寸",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "New artwork for Witch spells 7-12: Fan Riot, Monster Summon, Concert Miracle, Skill Seal, Fate Wheel, Witch's Gift",
-    "All 12 spells now have their own artwork",
+    "Fixed battle screen cropped/black on the right and looking stuck: canvas now always fits fully between the side rails",
+    "Screen size auto-corrects on rotation and when returning to the game",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.12.1/PIXEL_ODYSSEY_v226.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.12.2/PIXEL_ODYSSEY_v227.apk",
   "apkSize": 9415861
 }
