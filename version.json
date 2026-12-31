@@ -1,17 +1,19 @@
 {
-  "versionCode": 236,
-  "versionName": "2.14.6",
-  "notes": "大富翁命運/機會/休息/補給四格不同顏色區分",
+  "versionCode": 237,
+  "versionName": "2.14.7",
+  "notes": "大富翁繞圈隊長開會演唱會簽名小遊戲＋魔法屋",
   "changelog": [
-    "大富翁四格用別的顏色區分：命運紫色、機會橘色、休息青綠色、補給藍色，一眼就分得出來",
-    "沒買下的土地仍是空白白色，買下來才變買家（玩家）顏色，不變",
+    "繞完台灣一圈跑一次隊長開會：安排演唱會、簽名會，再玩一次小遊戲拿獎勵",
+    "景點明信片小張放格子中間，不用放大",
+    "魔法屋併入大富翁：踩到女巫隨機指定一位歌手，施放 12 種魔女魔法之一，小圖片放中央",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Four Monopoly tiles now have distinct colors: Fate purple, Chance orange, Rest teal, Supply blue",
-    "Unbought land stays blank white and only takes the buyer's color once bought, unchanged",
+    "Finishing a Taiwan lap runs the captain meeting once: concert, signing, then a mini-game for rewards",
+    "Scenic postcards sit small in the middle of each tile, not enlarged",
+    "Magic House joins Monopoly: the witch randomly picks a singer and casts one of 12 witch spells, small image in the center",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.6/PIXEL_ODYSSEY_v239.apk",
-  "apkSize": 9448715
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.7/PIXEL_ODYSSEY_v240.apk",
+  "apkSize": 9452811
 }
