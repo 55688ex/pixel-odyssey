@@ -1,19 +1,21 @@
 {
-  "versionCode": 227,
-  "versionName": "2.13.0",
-  "notes": "彈珠台2代精細版",
+  "versionCode": 228,
+  "versionName": "2.13.1",
+  "notes": "彈珠台火箭發射台",
   "changelog": [
-    "彈珠台精細大改版：霓虹大盤面（拿掉轉盤/球數/炮台，只留細Boss血條）、立體釘子、底部槽位50/60/50/130皇冠、聖誕帽彈珠",
-    "特效全開：碰綠色眼睛球加速、粉紅三角分裂成3顆，再加漩渦磁鐵、星星×2.2、彩虹傳送門、雪花慢動作、禮物炸彈",
-    "命中震蕩+音效：畫面震動與手機震動（可關），每個特效都有專屬音效（音效開關控制）",
+    "彈珠台綠色眼睛加速球加到 3 顆，底部槽位更立體（擠出側面、凹陷槽口、分隔柱，入槽閃亮），碰特效整台機台搖擺震動",
+    "彈珠加乘：每顆彈珠碰釘子與特效累積加乘（最高 ×5），入槽結算乘上；拿掉下面兩隻粉色扶手棒",
+    "火箭發射台軌道：霓虹軌道、發射架、倒數燈、煙霧與火箭火焰；🤖自動預設自動發射，🚀手動按住拉桿蓄力放開由下往上發射，右上隨時切換",
+    "音效與震動更豐富：特效分層音效、節奏型震動（可關）",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Pachinko refined: big neon board (no turntable/ball count/turrets, thin boss bar only), 3D pegs, bottom slots 50/60/50/130 crown, Santa-hat balls",
-    "Effects: green eye boosts speed, pink triangles split a ball into 3, plus vortex magnet, star x2.2, rainbow portals, snowflake slow-motion and gift bomb",
-    "Hit shake + sound: screen shake and phone vibration (can be turned off), each effect has its own SFX (sound toggle)",
+    "Pachinko now has 3 green-eye speed boosts, deeper 3D bottom slots, and the whole cabinet rocks when effects trigger",
+    "Ball multiplier: each ball builds a multiplier from pegs and effects (up to x5), applied when it lands; pink flipper sticks removed",
+    "Rocket launch-pad rail with neon tracks, gantry, countdown lights, smoke and rocket flame; auto mode launches on its own (default), manual mode hold to pull the plunger and release to launch upward, switch anytime at top right",
+    "Richer layered sound effects and rhythmic vibration patterns (can be turned off)",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.13.0/PIXEL_ODYSSEY_v230.apk",
-  "apkSize": 9419957
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.13.1/PIXEL_ODYSSEY_v231.apk",
+  "apkSize": 9424053
 }
