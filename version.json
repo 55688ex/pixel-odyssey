@@ -1,17 +1,21 @@
 {
   "versionCode": 235,
   "versionName": "2.14.5",
-  "notes": "骰子音效修復＋角色語音＋魔女音效語音",
+  "notes": "骰子音效修復＋角色語音＋格子白色買下變色＋整排租金加倍＋15種卡片轉嫁",
   "changelog": [
-    "修骰子真機沒聲音：音效改預設開啟（以前初始化被強制關閉）、觸控解鎖音訊、骰子與腳步聲加大",
-    "角色講話有語音：大富翁垃圾話、機會/命運抽卡會念出來，每位歌手音高不同（音效開關控制）",
-    "魔女魔法音效語音：開殿堂與施法有魔法聲並念出魔法名",
+    "修骰子沒聲音：音效改預設開（只有明確關閉才保持關），觸控解鎖音訊，骰子/落定/腳步音量加大",
+    "角色講話有語音：歌手垃圾話、魔女魔法、機會/命運抽卡都會念出來（每位歌手音高不同，音效開關要開）",
+    "大富翁格子：還沒買下的格子空白白色，買下來才變買家（玩家）顏色",
+    "整排同玩家租金加倍：買下整排全部土地，該排租金 x2",
+    "15 種機會/命運卡：好卡免費自己拿或加價轉嫁給別人，壞卡付加價丟給對手或免費自己扛",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Fixed silent dice on phone: sound now defaults on (was forced off at init), touch unlocks audio, dice and footsteps louder",
-    "Characters now speak: Monopoly trash talk and chance/fate cards are voiced, each singer with her own pitch (sound toggle controls it)",
-    "Witch magic sound and voice: opening the chamber and casting plays a magic cue and speaks the spell name",
+    "Dice sound fixed: SFX default on (only an explicit off stays off), touch unlocks audio, dice/landing/footsteps louder",
+    "Characters now speak: singer trash talk, witch spells and chance/fate cards are voiced (different pitch per singer, sound toggle must be on)",
+    "Monopoly tiles: unbought tiles stay blank white, a bought tile takes the buyer's color",
+    "Whole-row rent doubled: own every land tile in a row and its rent is x2",
+    "15 chance/fate cards: keep a good card free or pass it on at a markup; dump a bad card on a rival by paying the markup or take it free yourself",
     "Contact: pixelody.tw@gmail.com"
   ],
   "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.5/PIXEL_ODYSSEY_v238.apk",
