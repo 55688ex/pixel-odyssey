@@ -1,17 +1,19 @@
 {
-  "versionCode": 234,
-  "versionName": "2.14.4",
-  "notes": "所有字清楚＋大富翁音效加強",
+  "versionCode": 235,
+  "versionName": "2.14.5",
+  "notes": "骰子音效修復＋角色語音＋魔女音效語音",
   "changelog": [
-    "所有字改清楚跟左右欄一樣：小遊戲與大富翁改高解析繪製（1280x720 實際像素、依裝置像素比放大），不再是 320x180 放大糊字",
-    "大富翁音效加強：骰子 3 秒滾動喀啦聲＋落定聲、走路每格腳步聲、機車/汽車引擎聲，買房、收租、機會/命運抽卡、演唱會、粉絲站、聖誕樹、補給、稅金、走完一圈全有專屬音效（音效開關要開）",
+    "修骰子真機沒聲音：音效改預設開啟（以前初始化被強制關閉）、觸控解鎖音訊、骰子與腳步聲加大",
+    "角色講話有語音：大富翁垃圾話、機會/命運抽卡會念出來，每位歌手音高不同（音效開關控制）",
+    "魔女魔法音效語音：開殿堂與施法有魔法聲並念出魔法名",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "All text is now crisp like the side rails: mini-games and Monopoly render at high resolution (1280x720 real pixels, scaled by device pixel ratio) instead of blurry 320x180 upscaling",
-    "Monopoly sound upgraded: dice rattle through the 3s roll plus landing thock, footsteps per tile, scooter/car engine sounds, and dedicated cues for buying, rent, chance/fate cards, concerts, fan stops, Xmas tree, supply, tax and finishing a lap (sound toggle must be on)",
+    "Fixed silent dice on phone: sound now defaults on (was forced off at init), touch unlocks audio, dice and footsteps louder",
+    "Characters now speak: Monopoly trash talk and chance/fate cards are voiced, each singer with her own pitch (sound toggle controls it)",
+    "Witch magic sound and voice: opening the chamber and casting plays a magic cue and speaks the spell name",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.4/PIXEL_ODYSSEY_v237.apk",
-  "apkSize": 9444619
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.5/PIXEL_ODYSSEY_v238.apk",
+  "apkSize": 9448715
 }
