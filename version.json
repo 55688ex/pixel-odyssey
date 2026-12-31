@@ -1,21 +1,23 @@
 {
-  "versionCode": 228,
-  "versionName": "2.13.1",
-  "notes": "彈珠台火箭發射台",
+  "versionCode": 229,
+  "versionName": "2.13.2",
+  "notes": "三輪回原點＋看門狗防卡住",
   "changelog": [
-    "彈珠台綠色眼睛加速球加到 3 顆，底部槽位更立體（擠出側面、凹陷槽口、分隔柱，入槽閃亮），碰特效整台機台搖擺震動",
-    "彈珠加乘：每顆彈珠碰釘子與特效累積加乘（最高 ×5），入槽結算乘上；拿掉下面兩隻粉色扶手棒",
-    "火箭發射台軌道：霓虹軌道、發射架、倒數燈、煙霧與火箭火焰；🤖自動預設自動發射，🚀手動按住拉桿蓄力放開由下往上發射，右上隨時切換",
-    "音效與震動更豐富：特效分層音效、節奏型震動（可關）",
+    "每 3 輪自動循環回原點重置流程（待領獎勵保留、重置後再領），避免流程卡住累積",
+    "看門狗每 2 秒巡檢：主迴圈停跳、畫布尺寸跑掉、流程階段卡死自動修復；系統選單新增「🔄 重置畫面」按鈕",
+    "怪打完才能換畫面：縣市切換、加成三選一、小遊戲、結局演唱會都要等怪全清；三選一期間戰鬥不推進，選完才刷下一波",
+    "怪卡住檢查：20 秒無進展或一波打超過 45 秒，自動清怪進下一輪（金幣照給）",
+    "聖誕樹掛機模式隨時可切換，原點重置會等離開樹模式才執行，不擋掛機",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Pachinko now has 3 green-eye speed boosts, deeper 3D bottom slots, and the whole cabinet rocks when effects trigger",
-    "Ball multiplier: each ball builds a multiplier from pegs and effects (up to x5), applied when it lands; pink flipper sticks removed",
-    "Rocket launch-pad rail with neon tracks, gantry, countdown lights, smoke and rocket flame; auto mode launches on its own (default), manual mode hold to pull the plunger and release to launch upward, switch anytime at top right",
-    "Richer layered sound effects and rhythmic vibration patterns (can be turned off)",
+    "Every 3 rounds the flow cycles back to the origin point and resets (pending rewards are kept and claimed after), so stuck states cannot pile up",
+    "Watchdog checks every 2 seconds: stalled main loop, canvas size drift and stuck flow phases auto-recover; new Reset Screen button in the system menu",
+    "Monsters must be fully defeated before the screen changes: county switch, bonus pick, mini-games and ending concert all wait for a full clear; battle pauses during the bonus pick and the next wave spawns after",
+    "Stuck-monster check: no progress for 20s or one wave over 45s auto-clears the monsters and advances (gold still paid)",
+    "Christmas-tree idle mode can be entered anytime; the origin reset waits until you leave tree mode",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.13.1/PIXEL_ODYSSEY_v231.apk",
-  "apkSize": 9424053
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.13.2/PIXEL_ODYSSEY_v232.apk",
+  "apkSize": 9428149
 }
