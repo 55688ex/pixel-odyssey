@@ -1,17 +1,17 @@
 {
-  "versionCode": 225,
-  "versionName": "2.12.3",
-  "notes": "圖卡住右邊黑修復",
+  "versionCode": 226,
+  "versionName": "2.12.4",
+  "notes": "當機修復",
   "changelog": [
-    "修復戰鬥畫面右邊變黑、圖看起來卡住：畫面尺寸統一校正，完整填滿左右欄之間",
-    "移除黑色背景層，畫面每秒自動校正尺寸，轉向或切回遊戲也會恢復",
+    "修復玩久了會當機：移除主迴圈每幀重複綁定的事件（無上限累積），畫面文字與廣告牆改為需要時才更新",
+    "畫面尺寸校正改為真的改變才寫入，避免重複觸發版面重算",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Fixed battle screen black on the right / looking stuck: screen size is now unified and fills fully between the side rails",
-    "Removed the black backdrop layer; size auto-corrects every second and on rotation/return",
+    "Fixed freezing after playing a while: removed per-frame event bindings that accumulated without limit; HUD text and ad wall now update only when needed",
+    "Screen size correction now writes only when the size actually changes, avoiding repeated layout recalculation",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.12.3/PIXEL_ODYSSEY_v228.apk",
-  "apkSize": 9415861
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.12.4/PIXEL_ODYSSEY_v229.apk",
+  "apkSize": 9411765
 }
