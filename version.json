@@ -1,19 +1,21 @@
 {
-  "versionCode": 239,
-  "versionName": "2.14.9",
-  "notes": "左右選單修復＋小遊戲濃縮自己玩＋取消技能加成",
+  "versionCode": 240,
+  "versionName": "2.15.0",
+  "notes": "跨年101煙火版：巡迴台灣結束放十秒煙火＋倒數歡呼＋紀念桌布收藏",
   "changelog": [
-    "左右選單修復：大富翁時面板項目（排行榜、問卷、偶像、圖鑑、系統等）現在都進得去，不再被棋盤畫面蓋住吃掉觸控",
-    "小遊戲濃縮在中間顯示區域自己玩、不用跳出：小遊戲庫選的遊戲全自動在區域內玩，玩完回到大富翁棋盤繼續（棋盤保留）；演唱會也在顯示區域裡，選單視窗都開在區域內",
-    "遊戲畫面乾淨一點：拿掉蓋住棋盤標題的頂部條與多餘小條；取消小遊戲技能加成三選一",
+    "🎆《2027 台北101 星光跨年演唱會》登場：跨年主視覺四位歌手 Mika、星拉、月雅、桃兒與史萊姆寵物全員登場，煙火、舞台燈光、人物歡呼、觀眾螢光棒、跨年倒數拆成獨立動畫圖層，整個畫面真正動起來，越華麗越好",
+    "每次巡迴台灣一圈結束就放十秒煙火：倒數 10 秒（語音念秒數）、午夜跨年全場歡呼、五發大煙火齊放、粉絲+100，任何遊戲速度都是真實十秒",
+    "煙火可以開關避免手機耗電：點棋盤右上「🎆開/關」切換，設定會記住",
+    "活動結束後保留紀念桌布及圖鑑收藏：《2027 台北101星光跨年演唱會》紀念桌布在手機桌布圖鑑裡，看完跨年秀顯示已收藏，可下載",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Side menus fixed: panel items (leaderboard, survey, idol, atlas, system) are reachable during Monopoly instead of being covered by the board canvas",
-    "Mini-games play condensed inside the display area by themselves, no popup: library picks auto-play in the area and return to the kept Monopoly board; concerts and menu windows also stay inside the area",
-    "Cleaner screen: removed the top bar covering the board title and extra chips; mini-game skill bonus 3-choice cancelled",
+    "🎆 2027 Taipei 101 Starlight New Year Concert: Mika, Starla, Luna and Peach plus their slime pets star in the key visual, with fireworks, stage lights, cheering, crowd lightsticks and the countdown as separate animated layers — the whole scene truly moves",
+    "Every finished Taiwan lap ends with a 10-second fireworks show: 10-second countdown with voice, midnight finale with everyone cheering, five grand bursts, fans+100 — a real 10 seconds at any game speed",
+    "Fireworks can be switched off to save battery: tap the 🎆 toggle at the board's top-right; the setting is remembered",
+    "Memorial wallpaper and atlas collection kept after the event: the 2027 Taipei 101 New Year wallpaper lives in the Phone Wallpaper Atlas, marked collected after you watch the show, downloadable",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.9/PIXEL_ODYSSEY_v242.apk",
-  "apkSize": 9456907
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.0/PIXEL_ODYSSEY_v243.apk",
+  "apkSize": 10341827
 }
