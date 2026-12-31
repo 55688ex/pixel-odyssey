@@ -1,21 +1,17 @@
 {
-  "versionCode": 240,
-  "versionName": "2.15.0",
-  "notes": "跨年101煙火版：巡迴台灣結束放十秒煙火＋倒數歡呼＋紀念桌布收藏",
+  "versionCode": 241,
+  "versionName": "2.15.1",
+  "notes": "煙火放三次就好：跨年101煙火秀一局最多三次，之後不再循環",
   "changelog": [
-    "🎆《2027 台北101 星光跨年演唱會》登場：跨年主視覺四位歌手 Mika、星拉、月雅、桃兒與史萊姆寵物全員登場，煙火、舞台燈光、人物歡呼、觀眾螢光棒、跨年倒數拆成獨立動畫圖層，整個畫面真正動起來，越華麗越好",
-    "每次巡迴台灣一圈結束就放十秒煙火：倒數 10 秒（語音念秒數）、午夜跨年全場歡呼、五發大煙火齊放、粉絲+100，任何遊戲速度都是真實十秒",
-    "煙火可以開關避免手機耗電：點棋盤右上「🎆開/關」切換，設定會記住",
-    "活動結束後保留紀念桌布及圖鑑收藏：《2027 台北101星光跨年演唱會》紀念桌布在手機桌布圖鑑裡，看完跨年秀顯示已收藏，可下載",
+    "🎆 煙火放三次就好、不要再循環：巡迴台灣結束的十秒《2027 台北101 星光跨年演唱會》煙火秀，一局最多放三次，之後巡迴結束直接回棋盤繼續，不再一直循環放",
+    "跨年秀內容不變：四位歌手與史萊姆寵物倒數 10 秒、午夜歡呼、粉絲+100，煙火開關與紀念桌布圖鑑收藏保留",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "🎆 2027 Taipei 101 Starlight New Year Concert: Mika, Starla, Luna and Peach plus their slime pets star in the key visual, with fireworks, stage lights, cheering, crowd lightsticks and the countdown as separate animated layers — the whole scene truly moves",
-    "Every finished Taiwan lap ends with a 10-second fireworks show: 10-second countdown with voice, midnight finale with everyone cheering, five grand bursts, fans+100 — a real 10 seconds at any game speed",
-    "Fireworks can be switched off to save battery: tap the 🎆 toggle at the board's top-right; the setting is remembered",
-    "Memorial wallpaper and atlas collection kept after the event: the 2027 Taipei 101 New Year wallpaper lives in the Phone Wallpaper Atlas, marked collected after you watch the show, downloadable",
+    "🎆 Fireworks only three times, no more looping: the 10-second 2027 Taipei 101 New Year show at the end of a Taiwan lap now plays at most 3 times per game; after that, finishing a lap returns straight to the board",
+    "The show itself is unchanged: four singers and slime pets, 10-second countdown, midnight cheers, fans+100, fireworks toggle and memorial wallpaper collection kept",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.0/PIXEL_ODYSSEY_v243.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.1/PIXEL_ODYSSEY_v244.apk",
   "apkSize": 10341827
 }
