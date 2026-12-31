@@ -1,23 +1,17 @@
 {
-  "versionCode": 235,
-  "versionName": "2.14.5",
-  "notes": "骰子音效修復＋角色語音＋格子白色買下變色＋整排租金加倍＋15種卡片轉嫁",
+  "versionCode": 236,
+  "versionName": "2.14.6",
+  "notes": "大富翁命運/機會/休息/補給四格不同顏色區分",
   "changelog": [
-    "修骰子沒聲音：音效改預設開（只有明確關閉才保持關），觸控解鎖音訊，骰子/落定/腳步音量加大",
-    "角色講話有語音：歌手垃圾話、魔女魔法、機會/命運抽卡都會念出來（每位歌手音高不同，音效開關要開）",
-    "大富翁格子：還沒買下的格子空白白色，買下來才變買家（玩家）顏色",
-    "整排同玩家租金加倍：買下整排全部土地，該排租金 x2",
-    "15 種機會/命運卡：好卡免費自己拿或加價轉嫁給別人，壞卡付加價丟給對手或免費自己扛",
+    "大富翁四格用別的顏色區分：命運紫色、機會橘色、休息青綠色、補給藍色，一眼就分得出來",
+    "沒買下的土地仍是空白白色，買下來才變買家（玩家）顏色，不變",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Dice sound fixed: SFX default on (only an explicit off stays off), touch unlocks audio, dice/landing/footsteps louder",
-    "Characters now speak: singer trash talk, witch spells and chance/fate cards are voiced (different pitch per singer, sound toggle must be on)",
-    "Monopoly tiles: unbought tiles stay blank white, a bought tile takes the buyer's color",
-    "Whole-row rent doubled: own every land tile in a row and its rent is x2",
-    "15 chance/fate cards: keep a good card free or pass it on at a markup; dump a bad card on a rival by paying the markup or take it free yourself",
+    "Four Monopoly tiles now have distinct colors: Fate purple, Chance orange, Rest teal, Supply blue",
+    "Unbought land stays blank white and only takes the buyer's color once bought, unchanged",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.5/PIXEL_ODYSSEY_v238.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.6/PIXEL_ODYSSEY_v239.apk",
   "apkSize": 9448715
 }
