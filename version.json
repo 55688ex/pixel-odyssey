@@ -1,21 +1,19 @@
 {
-  "versionCode": 230,
-  "versionName": "2.14.0",
-  "notes": "台灣大富翁登場",
+  "versionCode": 231,
+  "versionName": "2.14.1",
+  "notes": "大富翁截圖排版",
   "changelog": [
-    "第 34 款小遊戲「台灣大富翁」：棋盤是地瓜形狀的台灣島，24 格沿海岸繞一圈，Mika、星拉、月雅、桃兒輪流走格買地、收租、開演唱會加粉絲",
-    "交通手段決定骰子：🚶走路 1 顆、🛵機車 2 顆、🚗汽車 3 顆立體骰子，骰子動畫滾 3 秒",
-    "走路會講垃圾話：每位歌手至少 20 種（含 Oh my god 系列），中英雙語",
-    "預設全自動；切手動可選交通手段再點擲骰子，不按會自動擲不卡流程；小遊戲庫與說明書同步更新",
+    "台灣大富翁改用新排版：頂部標題列、左側矩形外圈棋盤、中央地瓜島＋事件卡＋金幣破關進度、右側買房子收租／走完一圈抽獎／魔女命運殿堂／AI對手歌手資訊欄",
+    "骰子改回原本 2D 平面骰，滾動動畫 3 秒；走路1顆、機車2顆、汽車3顆不變",
+    "玩法不變：邊走邊打怪、買房收租、垃圾話、預設全自動手動可選",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Mini-game #34 Taiwan Monopoly: sweet-potato shaped Taiwan board, 24 coastal tiles; Mika, Starla, Luna and Peach walk, buy land, collect rent and hold concerts for fans",
-    "Transport decides dice: walk 1 die, scooter 2 dice, car 3 dice — 3D dice roll for 3 seconds",
-    "Walking trash talk: 20+ lines per singer (including Oh my god lines), Chinese and English",
-    "Auto by default; manual picks transport then rolls, auto-rolls if idle so it never blocks; library and manuals updated",
+    "Taiwan Monopoly new layout: title bar, rectangular perimeter board, island + event card + coin progress, right panel for houses/rent, lap draw, Witch Chamber and AI rivals",
+    "Dice back to flat 2D, 3-second roll animation; walk 1, scooter 2, car 3 dice unchanged",
+    "Gameplay unchanged: walk & fight, buy/rent, trash talk, auto by default with manual option",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.0/PIXEL_ODYSSEY_v233.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.1/PIXEL_ODYSSEY_v234.apk",
   "apkSize": 9440523
 }
