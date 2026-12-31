@@ -1,17 +1,17 @@
 {
-  "versionCode": 224,
-  "versionName": "2.12.2",
-  "notes": "畫面右邊裁切修復",
+  "versionCode": 225,
+  "versionName": "2.12.3",
+  "notes": "圖卡住右邊黑修復",
   "changelog": [
-    "修復戰鬥畫面右邊被裁切變黑、看起來卡住：畫布強制貼合左右欄之間完整顯示",
-    "轉向、切換回遊戲時自動重新校正畫面尺寸",
+    "修復戰鬥畫面右邊變黑、圖看起來卡住：畫面尺寸統一校正，完整填滿左右欄之間",
+    "移除黑色背景層，畫面每秒自動校正尺寸，轉向或切回遊戲也會恢復",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Fixed battle screen cropped/black on the right and looking stuck: canvas now always fits fully between the side rails",
-    "Screen size auto-corrects on rotation and when returning to the game",
+    "Fixed battle screen black on the right / looking stuck: screen size is now unified and fills fully between the side rails",
+    "Removed the black backdrop layer; size auto-corrects every second and on rotation/return",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.12.2/PIXEL_ODYSSEY_v227.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.12.3/PIXEL_ODYSSEY_v228.apk",
   "apkSize": 9415861
 }
