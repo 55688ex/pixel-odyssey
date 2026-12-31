@@ -1,17 +1,17 @@
 {
-  "versionCode": 232,
-  "versionName": "2.14.2",
-  "notes": "大富翁主體＋普通畫面修復",
+  "versionCode": 233,
+  "versionName": "2.14.3",
+  "notes": "大富翁主體填滿＋左右欄附上",
   "changelog": [
-    "台灣大富翁是主體遊戲（不是小遊戲）：選難度直接進大富翁，結算後自動下一局，按「回戰鬥」離開；說明書文案同步修正",
-    "修普通進來畫面不對：反派 Boss 只出目前難度那 3 隻（普通不再跳超地獄 Boss），台灣場景招牌改台灣／夜市／珍奶／溫泉／老街，不再寫東京",
+    "台灣大富翁主體畫面填滿左右欄之間，原本左邊選單/遠征/角色/技能/迷你遊戲/偶像與右邊時間電池/暫停/速度/半自動/系統/聊天都附上去保持可點",
+    "拿掉上面小遊戲式手動/自動欄（大富翁不是小遊戲，主體全自動；手動只留圖鑑重玩），只留 SKIP/回戰鬥小按鈕",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Taiwan Monopoly is the main game (not a mini-game): pick a difficulty and go straight in, rounds auto-loop, tap Back to Battle to leave; manual copy fixed",
-    "Fixed wrong Normal screen: villain Bosses now match your difficulty (no Abyss boss on Normal), Taiwan scene signs now read Taiwan/night market/bubble tea/hot spring/old street instead of Tokyo",
+    "Taiwan Monopoly main screen now fills the space between the original left and right rails, keeping menu/expedition/party/skills/mini-games/idol and clock/pause/speed/system/chat attached and tappable",
+    "Removed the mini-game style auto/manual bar on top (Monopoly is the main game and runs fully auto; manual remains in library replay), leaving only small SKIP / Back to Battle buttons",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.2/PIXEL_ODYSSEY_v235.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.3/PIXEL_ODYSSEY_v236.apk",
   "apkSize": 9444619
 }
