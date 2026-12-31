@@ -1,17 +1,17 @@
 {
-  "versionCode": 241,
-  "versionName": "2.15.1",
-  "notes": "煙火放三次就好：跨年101煙火秀一局最多三次，之後不再循環",
+  "versionCode": 242,
+  "versionName": "2.15.2",
+  "notes": "演唱會和小遊戲縮小進格子框框：原本動畫縮小播放，再疊上現在的動畫",
   "changelog": [
-    "🎆 煙火放三次就好、不要再循環：巡迴台灣結束的十秒《2027 台北101 星光跨年演唱會》煙火秀，一局最多放三次，之後巡迴結束直接回棋盤繼續，不再一直循環放",
-    "跨年秀內容不變：四位歌手與史萊姆寵物倒數 10 秒、午夜歡呼、粉絲+100，煙火開關與紀念桌布圖鑑收藏保留",
+    "🎤 演唱會畫面縮小：繞完台灣一圈開演唱會時，把原本的女團打歌舞台動畫縮小放進棋盤格子裡面的框框播放，再疊上標題、歌手圓圈跳動和事件列，不再只是大面板",
+    "🎮 小遊戲畫面縮小：繞圈小遊戲（彈珠台／推金幣／史萊姆賽跑／刮刮樂／電光塔／太鼓）把原本的小遊戲動畫縮小塞進格子框框裡自己玩，疊上現在的動畫，玩完回棋盤繼續",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "🎆 Fireworks only three times, no more looping: the 10-second 2027 Taipei 101 New Year show at the end of a Taiwan lap now plays at most 3 times per game; after that, finishing a lap returns straight to the board",
-    "The show itself is unchanged: four singers and slime pets, 10-second countdown, midnight cheers, fans+100, fireworks toggle and memorial wallpaper collection kept",
+    "🎤 Concert shrunk into the tile frame: finishing a Taiwan lap now plays the original girl-group stage animation shrunk inside the board's inner frame, with the current title, bobbing singers and event line on top",
+    "🎮 Mini-game shrunk into the tile frame: the lap mini-game (pinball / coin pusher / slime race / scratch / electric tower / taiko) plays its original animation shrunk inside the frame, then returns to the board",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.1/PIXEL_ODYSSEY_v244.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.2/PIXEL_ODYSSEY_v245.apk",
   "apkSize": 10341827
 }
