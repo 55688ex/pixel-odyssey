@@ -1,19 +1,19 @@
 {
-  "versionCode": 237,
-  "versionName": "2.14.7",
-  "notes": "大富翁繞圈隊長開會演唱會簽名小遊戲＋魔法屋",
+  "versionCode": 238,
+  "versionName": "2.14.8",
+  "notes": "大富翁破產淘汰＋隊長開會明顯顯示",
   "changelog": [
-    "繞完台灣一圈跑一次隊長開會：安排演唱會、簽名會，再玩一次小遊戲拿獎勵",
-    "景點明信片小張放格子中間，不用放大",
-    "魔法屋併入大富翁：踩到女巫隨機指定一位歌手，施放 12 種魔女魔法之一，小圖片放中央",
+    "大富翁破產規則：錢低於 0 破產淘汰、土地釋出；所有人破產只剩一人結束，Mika 先破產也結束；取消約 30 秒計時重置，一直玩到分出勝負",
+    "隊長開會明顯顯示：寫明隊長 Mika 準備安排演唱會＋粉絲簽名會，議程含練歌練舞、全台十個演唱會地點輪流開、簽名賺錢、小遊戲",
+    "右下角改粉絲人數，粉絲收集里程碑 100/300/500/1000/2000/5000 達標給獎勵",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Finishing a Taiwan lap runs the captain meeting once: concert, signing, then a mini-game for rewards",
-    "Scenic postcards sit small in the middle of each tile, not enlarged",
-    "Magic House joins Monopoly: the witch randomly picks a singer and casts one of 12 witch spells, small image in the center",
+    "Monopoly bankruptcy: below $0 you are out and land is released; last one standing wins, and if Mika goes bankrupt first the game ends; no more ~30s timed reset",
+    "Captain meeting shown clearly: Captain Mika prepares the concert + fan signing, agenda includes rehearsal, ten Taiwan concert venues in rotation, signing income and a mini-game",
+    "Bottom-right now shows fan counts; fan collection milestones 100/300/500/1000/2000/5000 grant bonuses",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.7/PIXEL_ODYSSEY_v240.apk",
-  "apkSize": 9452811
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.8/PIXEL_ODYSSEY_v241.apk",
+  "apkSize": 9456907
 }
