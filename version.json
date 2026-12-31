@@ -1,17 +1,19 @@
 {
-  "versionCode": 226,
-  "versionName": "2.12.4",
-  "notes": "當機修復",
+  "versionCode": 227,
+  "versionName": "2.13.0",
+  "notes": "彈珠台2代精細版",
   "changelog": [
-    "修復玩久了會當機：移除主迴圈每幀重複綁定的事件（無上限累積），畫面文字與廣告牆改為需要時才更新",
-    "畫面尺寸校正改為真的改變才寫入，避免重複觸發版面重算",
+    "彈珠台精細大改版：霓虹大盤面（拿掉轉盤/球數/炮台，只留細Boss血條）、立體釘子、底部槽位50/60/50/130皇冠、聖誕帽彈珠",
+    "特效全開：碰綠色眼睛球加速、粉紅三角分裂成3顆，再加漩渦磁鐵、星星×2.2、彩虹傳送門、雪花慢動作、禮物炸彈",
+    "命中震蕩+音效：畫面震動與手機震動（可關），每個特效都有專屬音效（音效開關控制）",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Fixed freezing after playing a while: removed per-frame event bindings that accumulated without limit; HUD text and ad wall now update only when needed",
-    "Screen size correction now writes only when the size actually changes, avoiding repeated layout recalculation",
+    "Pachinko refined: big neon board (no turntable/ball count/turrets, thin boss bar only), 3D pegs, bottom slots 50/60/50/130 crown, Santa-hat balls",
+    "Effects: green eye boosts speed, pink triangles split a ball into 3, plus vortex magnet, star x2.2, rainbow portals, snowflake slow-motion and gift bomb",
+    "Hit shake + sound: screen shake and phone vibration (can be turned off), each effect has its own SFX (sound toggle)",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.12.4/PIXEL_ODYSSEY_v229.apk",
-  "apkSize": 9411765
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.13.0/PIXEL_ODYSSEY_v230.apk",
+  "apkSize": 9419957
 }
