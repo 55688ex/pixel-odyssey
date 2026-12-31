@@ -1,17 +1,17 @@
 {
-  "versionCode": 233,
-  "versionName": "2.14.3",
-  "notes": "大富翁主體填滿＋左右欄附上",
+  "versionCode": 234,
+  "versionName": "2.14.4",
+  "notes": "所有字清楚＋大富翁音效加強",
   "changelog": [
-    "台灣大富翁主體畫面填滿左右欄之間，原本左邊選單/遠征/角色/技能/迷你遊戲/偶像與右邊時間電池/暫停/速度/半自動/系統/聊天都附上去保持可點",
-    "拿掉上面小遊戲式手動/自動欄（大富翁不是小遊戲，主體全自動；手動只留圖鑑重玩），只留 SKIP/回戰鬥小按鈕",
+    "所有字改清楚跟左右欄一樣：小遊戲與大富翁改高解析繪製（1280x720 實際像素、依裝置像素比放大），不再是 320x180 放大糊字",
+    "大富翁音效加強：骰子 3 秒滾動喀啦聲＋落定聲、走路每格腳步聲、機車/汽車引擎聲，買房、收租、機會/命運抽卡、演唱會、粉絲站、聖誕樹、補給、稅金、走完一圈全有專屬音效（音效開關要開）",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "Taiwan Monopoly main screen now fills the space between the original left and right rails, keeping menu/expedition/party/skills/mini-games/idol and clock/pause/speed/system/chat attached and tappable",
-    "Removed the mini-game style auto/manual bar on top (Monopoly is the main game and runs fully auto; manual remains in library replay), leaving only small SKIP / Back to Battle buttons",
+    "All text is now crisp like the side rails: mini-games and Monopoly render at high resolution (1280x720 real pixels, scaled by device pixel ratio) instead of blurry 320x180 upscaling",
+    "Monopoly sound upgraded: dice rattle through the 3s roll plus landing thock, footsteps per tile, scooter/car engine sounds, and dedicated cues for buying, rent, chance/fate cards, concerts, fan stops, Xmas tree, supply, tax and finishing a lap (sound toggle must be on)",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.3/PIXEL_ODYSSEY_v236.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.14.4/PIXEL_ODYSSEY_v237.apk",
   "apkSize": 9444619
 }
