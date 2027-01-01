@@ -1,17 +1,17 @@
 {
-  "versionCode": 244,
-  "versionName": "2.15.4",
-  "notes": "彈珠台分數格發光：分數越高光芒越大",
+  "versionCode": 245,
+  "versionName": "2.15.5",
+  "notes": "左下稅金格改魔法屋，女巫中文語音講話指定歌手",
   "changelog": [
-    "✨ 彈珠台分數格發光特效：彈珠掉進底部任何分數格，那一格立刻爆出光芒、向上光柱、旋轉星芒和擴散光圈",
-    "👑 分數越高光芒越大：130 皇冠格最大、60 次之、50 最小；彈珠帶著加乘入槽時，實際得分越高、光芒越誇張",
+    "🔮 左下角稅金格改成魔法屋：棋盤現在有兩間紫色魔法屋，踩到不再扣稅金",
+    "🎙 女巫講話臨場感：踩進魔法屋，女巫用中文語音說誰踩進來、水晶球指定哪一位歌手、施放什麼魔法、發生什麼事，中央顯示女巫圖和台詞",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "✨ Pinball score-slot glow: when a ball lands in any bottom score slot, that slot bursts with a halo, rising light pillar, rotating star rays and expanding rings",
-    "👑 Higher score, bigger glow: the 130 crown slot glows biggest, then 60, then 50; landing with a ball multiplier makes the glow even larger",
+    "🔮 Bottom-left Tax tile is now a Magic House: the board has two purple Magic Houses and no tax charge",
+    "🎙 The witch speaks: stepping in, she announces in voice who entered, whom the crystal ball chooses, which spell she casts and what happens, with her portrait and lines in the center",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.4/PIXEL_ODYSSEY_v247.apk",
-  "apkSize": 10345923
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.5/PIXEL_ODYSSEY_v248.apk",
+  "apkSize": 10350019
 }
