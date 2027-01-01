@@ -1,17 +1,17 @@
 {
-  "versionCode": 243,
-  "versionName": "2.15.3",
-  "notes": "大富翁縣市排版對齊：縣市名、明信片、價格分列不重疊",
+  "versionCode": 244,
+  "versionName": "2.15.4",
+  "notes": "彈珠台分數格發光：分數越高光芒越大",
   "changelog": [
-    "🧩 大富翁縣市格子排版對齊：每一格改分列排好——上面色條、縣市名置中、景點明信片小張在中間、價格在下面，字體不再疊在一起，全部在框框裡面對齊",
-    "♟️ 玩家棋子改停在格子旁邊的棋盤內側，不再蓋住縣市名和價格；垃圾話泡泡也縮進棋盤中央，不蓋左右縣市格",
+    "✨ 彈珠台分數格發光特效：彈珠掉進底部任何分數格，那一格立刻爆出光芒、向上光柱、旋轉星芒和擴散光圈",
+    "👑 分數越高光芒越大：130 皇冠格最大、60 次之、50 最小；彈珠帶著加乘入槽時，實際得分越高、光芒越誇張",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "🧩 Monopoly county tiles aligned: each tile now has separate rows — color header, centered county name, small scenic postcard in the middle, price at the bottom — text no longer stacks and everything fits inside the frame",
-    "♟️ Player tokens now hover beside their tile inside the board instead of covering the county name and price; the trash-talk bubble stays in the board center",
+    "✨ Pinball score-slot glow: when a ball lands in any bottom score slot, that slot bursts with a halo, rising light pillar, rotating star rays and expanding rings",
+    "👑 Higher score, bigger glow: the 130 crown slot glows biggest, then 60, then 50; landing with a ball multiplier makes the glow even larger",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.3/PIXEL_ODYSSEY_v246.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.4/PIXEL_ODYSSEY_v247.apk",
   "apkSize": 10345923
 }
