@@ -1,1 +1,21 @@
-{"apkSize": 10358211, "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.7/PIXEL_ODYSSEY_v250.apk", "changelog": ["🎴 加成翻牌排版修好：繞圈翻牌三張卡在棋盤中央框內等寬置中對齊，不再整組偏左", "🃏 卡名與效果字完整顯示在卡框裡面自動換行，不再溢出框外或被截斷，選中的卡有金色光暈和紅色「選中」標籤", "📐 翻牌標題、底下說明字和進度圓點全部置中對齊在框內", "聯絡作者：pixelody.tw@gmail.com"], "changelogEn": ["🎴 Bonus flip layout fixed: the three lap flip cards are equal-width and centered in the board frame, no longer shifted left", "🃏 Card names and effect text wrap fully inside each card, never overflowing or clipped; the picked card gets a gold glow and red PICK badge", "📐 Flip title, caption and progress dots are all centered inside the frame", "Contact: pixelody.tw@gmail.com"], "notes": "加成翻牌排版修復：三卡置中對齊、文字完整在框內", "versionCode": 247, "versionName": "2.15.7"}
+{
+  "apkSize": 10362307,
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.8/PIXEL_ODYSSEY_v251.apk",
+  "changelog": [
+    "🎰 大富翁版面重排：右邊四個資訊框往左移進棋盤，藍色縣市框擴大圍住整個棋盤，黃色分隔線去掉",
+    "🎰 右邊空白做精緻拉霸機：繞完台灣一圈自動拉一次，歌手／史萊姆／金幣連線大獎，煙火＋語音＋高興表情包",
+    "👿 拉到敵對頭像扣粉絲也扣錢（敵對高興表情包）；沒連線也有小粉絲獎勵",
+    "🗣️ 走路講乾話都有語音，有錢的歌手會喊「我有錢！我很有錢！」，買下土地也會喊",
+    "聯絡作者：pixelody.tw@gmail.com"
+  ],
+  "changelogEn": [
+    "🎰 Monopoly layout: the four info boxes move left into the board, the blue county frame expands around the whole board, yellow divider removed",
+    "🎰 Exquisite slot machine on the right: one auto pull per Taiwan lap; singer/slime/coin line = jackpot with fireworks, voice and happy expression",
+    "👿 Enemy avatar steals fans and coins (enemy happy expression); no line still gives small fans",
+    "🗣️ Walking trash talk is voiced; rich singers shout 'I have money! I am so rich!' and so does buying land",
+    "Contact: pixelody.tw@gmail.com"
+  ],
+  "notes": "大富翁四框左移、縣市框擴大、右邊精緻拉霸繞圈拉一次",
+  "versionCode": 248,
+  "versionName": "2.15.8"
+}
