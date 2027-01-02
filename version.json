@@ -1,21 +1,17 @@
 {
   "apkSize": 10362307,
-  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.8/PIXEL_ODYSSEY_v251.apk",
+  "apkUrl": "https://github.com/55688ex/pixel-odyssey/releases/download/v2.15.9/PIXEL_ODYSSEY_v252.apk",
   "changelog": [
-    "🎰 大富翁版面重排：右邊四個資訊框往左移進棋盤，藍色縣市框擴大圍住整個棋盤，黃色分隔線去掉",
-    "🎰 右邊空白做精緻拉霸機：繞完台灣一圈自動拉一次，歌手／史萊姆／金幣連線大獎，煙火＋語音＋高興表情包",
-    "👿 拉到敵對頭像扣粉絲也扣錢（敵對高興表情包）；沒連線也有小粉絲獎勵",
-    "🗣️ 走路講乾話都有語音，有錢的歌手會喊「我有錢！我很有錢！」，買下土地也會喊",
+    "🔀 放置模式／大富翁模式隨時互相切換：左欄新增模式切換選項，放置戰鬥時按「大富翁」切回棋盤，大富翁時按「放置模式」切回自動戰鬥",
+    "🎲 切換不重開、不結算：切回大富翁繼續同一局棋盤（位置、土地、錢、粉絲都保留），放置戰鬥也接著打",
     "聯絡作者：pixelody.tw@gmail.com"
   ],
   "changelogEn": [
-    "🎰 Monopoly layout: the four info boxes move left into the board, the blue county frame expands around the whole board, yellow divider removed",
-    "🎰 Exquisite slot machine on the right: one auto pull per Taiwan lap; singer/slime/coin line = jackpot with fireworks, voice and happy expression",
-    "👿 Enemy avatar steals fans and coins (enemy happy expression); no line still gives small fans",
-    "🗣️ Walking trash talk is voiced; rich singers shout 'I have money! I am so rich!' and so does buying land",
+    "🔀 Idle mode / Monopoly mode switch anytime: new left-rail mode option — tap Monopoly during idle battle, tap Idle during Monopoly",
+    "🎲 Switching never restarts or settles: returning to Monopoly continues the same board (positions, land, money, fans kept), idle battle resumes too",
     "Contact: pixelody.tw@gmail.com"
   ],
-  "notes": "大富翁四框左移、縣市框擴大、右邊精緻拉霸繞圈拉一次",
-  "versionCode": 248,
-  "versionName": "2.15.8"
+  "notes": "放置模式與大富翁模式隨時互相切換，同一局棋盤保留",
+  "versionCode": 249,
+  "versionName": "2.15.9"
 }
